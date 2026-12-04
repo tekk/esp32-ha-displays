@@ -5,30 +5,6 @@
 "base": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/"
 },
 "files": {
-"pan:bare-screen-jc1216a018n-spec": {
-"size": 806348,
-"sha256": "9fa5ef953031994f970eadddc9a3c6cc52003b7fa05d51c3ee1cee11542689bd",
-"original": "https://pan.jczn1688.com/directlink/1/Bare%20screen/JC1216A018N%20Spec.pdf",
-"kind": "guition-server",
-"type": "local",
-"url": "files/pan/bare-screen-jc1216a018n-spec.pdf"
-},
-"pan:bare-screen-jc2432a024n": {
-"size": 1947629,
-"sha256": "a21911b3d786ebda75fdfbdd6643882956654103837c63c53f81ef08110b298a",
-"original": "https://pan.jczn1688.com/directlink/1/Bare%20screen/JC2432A024N.pdf",
-"kind": "guition-server",
-"type": "local",
-"url": "files/pan/bare-screen-jc2432a024n.pdf"
-},
-"pan:bare-screen-jc2432a028n": {
-"size": 1889104,
-"sha256": "c81c667e9261778a0457628b94ec9e64c5121c250b22c64514b6ce563d328017",
-"original": "https://pan.jczn1688.com/directlink/1/Bare%20screen/JC2432A028N.pdf",
-"kind": "guition-server",
-"type": "local",
-"url": "files/pan/bare-screen-jc2432a028n.pdf"
-},
 "pan:bare-screen-jc3248a035n": {
 "size": 1175440,
 "sha256": "e7c05e956a219db8a6a42854078c64c42b26a26eed9fecdf383d2b03662d09e8",
@@ -451,30 +427,6 @@
 "type": "release",
 "url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/pc-monitor-pc-monitor.zip",
 "asset": "pc-monitor-pc-monitor.zip"
-},
-"pan:parallel-port-display-module-4-3inch-8080-module-ssd1963": {
-"size": 3240369,
-"sha256": "21490cf8d128f234925607a62363ab44394ef523d6ff86d5de9b5d3fd429ad0b",
-"original": "https://pan.jczn1688.com/directlink/1/Parallel%20port%20display%20module/4.3inch_8080_Module_SSD1963.zip",
-"kind": "guition-server",
-"type": "local",
-"url": "files/archives/parallel-port-display-module-4-3inch-8080-module-ssd1963.zip"
-},
-"pan:parallel-port-display-module-5-0inch-8080-module-ssd1963": {
-"size": 6485669,
-"sha256": "80dc9aa67ffeb4e9bea299b72fa3cbf031b71bf42c43753674821def0dc76d1d",
-"original": "https://pan.jczn1688.com/directlink/1/Parallel%20port%20display%20module/5.0inch_8080_Module_SSD1963.zip",
-"kind": "guition-server",
-"type": "local",
-"url": "files/archives/parallel-port-display-module-5-0inch-8080-module-ssd1963.zip"
-},
-"pan:parallel-port-display-module-7-0inch-8080-module-ssd1963": {
-"size": 2934544,
-"sha256": "9f5106767f53a47f1d3eb217fb8a609f8f1a86993f79c5caca3bbba9f1961805",
-"original": "https://pan.jczn1688.com/directlink/1/Parallel%20port%20display%20module/7.0inch_8080_Module_SSD1963.zip",
-"kind": "guition-server",
-"type": "local",
-"url": "files/archives/parallel-port-display-module-7-0inch-8080-module-ssd1963.zip"
 },
 "pan:spi-display-module-1-28inch-spi-module-gc9a01": {
 "size": 6894317,

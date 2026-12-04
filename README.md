@@ -10,7 +10,7 @@ Statický, vyhľadávateľný katalóg všetkých displejových dosiek **Guition
 | | |
 |---|---|
 | `site/` | hotový statický web (nasadzuje sa iba tento priečinok) / the deployable static site |
-| `site/data/models.json` | 280 modelov (Guition 97, Waveshare 78, M5Stack 39, LilyGO 28, Elecrow 19, Makerfabs 10, Seeed Studio 8, DFRobot 1; z toho 95 automaticky pridaných), normalizované parametre + zdroj (URL) ku každej hodnote |
+| `site/data/models.json` | 273 modelov (Guition 90, Waveshare 78, M5Stack 39, LilyGO 28, Elecrow 19, Makerfabs 10, Seeed Studio 8, DFRobot 1; z toho 95 automaticky pridaných), normalizované parametre + zdroj (URL) ku každej hodnote |
 | `site/data/archives.json` | 60 súborov z pan.jczn1688.com (8,7 GB) s mapovaním na modely |
 | `site/data/manifests/<slug>.json` | kompletný strom súborov každého archívu (`path,size,blob,kind`) |
 | `site/docs/b/` | extrahovaná dokumentácia (schémy, datasheety, README, vybrané demo zdrojáky), deduplikovaná podľa obsahu |

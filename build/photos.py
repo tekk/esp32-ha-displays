@@ -9,14 +9,17 @@ Sources, in priority order (never a photo of a different board – if unsure, sk
   3. data/curated/photos.json – manually verified extra photos {model: [{url, source_page, note}]}
 Output: site/assets/img/hd/<key>.webp (≤1600 px, <1 MB) + site/assets/img/th/<key>.webp (≤400 px),
 models.json images[] = {src, thumb, w, h, kind, orig, source_page, note}."""
-import json, os, re, io, hashlib, subprocess
+import json, os, re, io, hashlib, subprocess, sys
 from PIL import Image
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+from exclude import is_excluded, append_excluded, omit_archive
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'site')
 CFG = json.load(open(os.path.join(ROOT, 'build/config.json')))
 CACHE = os.path.normpath(os.environ.get('GUITION_CACHE') or os.path.join(ROOT, CFG['cache_dir']))
 PH_CACHE = os.path.join(CACHE, 'photos')
 HD, TH = 'assets/img/hd', 'assets/img/th'
+STATE_F = os.path.join(ROOT, 'data/raw/photo_state.json')
 MAX_HD, MAX_TH, MAX_BYTES = 1600, 400, 1_000_000
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
 
@@ -76,6 +79,9 @@ def main():
             if f.get('type') == 'archive': by_archive.setdefault(f['name'], []).append(o)
     stats = {'models': len(models), 'with_photo': 0, 'hd_ge_1000': 0, 'missing': [], 'images': 0}
     used = set()
+    models = [m for m in models if not is_excluded(id=m.get('id'), model=m.get('model'))]
+    stats['models'] = len(models)
+    prev_images = json.load(open(STATE_F)) if os.path.exists(STATE_F) else {}
     for m in models:
         if m['images'] and all(i['src'].startswith(HD) for i in m['images']):   # already processed (re-run)
             used.update(os.path.basename(i['src'])[:-5] for i in m['images'])
@@ -130,6 +136,15 @@ def main():
             for r in cand[:3]:
                 kind = 'drawing' if re.search(r'dimension|尺寸', r[0], re.I) else 'diagram'
                 add(open(os.path.join(SITE, 'docs/b', r[2]), 'rb').read(), kind, f['url'] + ' :: ' + r[0], f['url'], 'from the official archive ' + f['name'])
+        if not out:
+            # vendor fetch may fail (e.g. Cloudflare on waveshare.com); keep last verified local photos
+            for i in prev_images.get(m['id'], []):
+                src = i.get('src') or ''
+                if src and os.path.exists(os.path.join(SITE, src)):
+                    used.add(os.path.basename(src)[:-5] if src.endswith('.webp') else src)
+                    out.append(i)
+            if out:
+                print('  reused previous local photos for', m['id'])
         m['images'] = out
         photos = [i for i in out if i['kind'] == 'photo']
         stats['images'] += len(out)
@@ -138,11 +153,38 @@ def main():
             if max(max(i['w'], i['h']) for i in photos) >= 1000: stats['hd_ge_1000'] += 1
         else:
             stats['missing'].append(m['model'] + (' (diagram only)' if out else ''))
+    # boards with no local image at all are dropped from the catalog. They are
+    # appended to excluded.json only when they also had no previous local photo
+    # (a failed refetch of a board that already had photos must not stick).
+    dropped = [m for m in models if not m.get('images')]
+    if dropped:
+        drop_ids = {m['id'] for m in dropped}
+        for m in dropped:
+            had_prev = any(os.path.exists(os.path.join(SITE, i.get('src') or '')) for i in prev_images.get(m['id'], []))
+            if not had_prev:
+                append_excluded({'id': m['id'], 'model': m['model'], 'vendor': m['vendor'], 'reason': 'no photo'})
+            print('  dropped (no photo):', m['id'], m['vendor'])
+        models = [m for m in models if m.get('images')]
+        for m in models:
+            if m.get('siblings'):
+                m['siblings'] = [s for s in m['siblings'] if s not in drop_ids]
+        stats['dropped_no_photo'] = [{'id': m['id'], 'model': m['model'], 'vendor': m['vendor']} for m in dropped]
+        ap = os.path.join(SITE, 'data/archives.json')
+        if os.path.exists(ap):
+            arch = json.load(open(ap))
+            drop_models = {m['model'] for m in dropped}
+            arch = [a for a in arch if not omit_archive(a.get('name'))]
+            for a in arch:
+                a['models'] = [x for x in (a.get('models') or []) if x not in drop_models]
+            json.dump(arch, open(ap, 'w'), ensure_ascii=False, separators=(',', ':'))
+        stats['models'] = len(models)
+        stats['missing'] = [x for x in stats['missing'] if not any(x == m['model'] or x.startswith(m['model'] + ' ') for m in dropped)]
     # remove orphaned optimised files
     for d in (HD, TH):
         for fn in os.listdir(os.path.join(SITE, d)):
             if fn[:-5] not in used: os.remove(os.path.join(SITE, d, fn))
     json.dump(models, open(os.path.join(SITE, 'data/models.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({m['id']: m['images'] for m in models}, open(STATE_F, 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(stats, open(os.path.join(ROOT, 'data/raw/photo_stats.json'), 'w'), indent=1, ensure_ascii=False)
     sz = sum(os.path.getsize(os.path.join(SITE, d, f)) for d in (HD, TH) for f in os.listdir(os.path.join(SITE, d)))
     print(f"photos: {stats['with_photo']}/{len(models)} boards with photos, {stats['hd_ge_1000']} ≥1000px, {stats['images']} images, {sz/1e6:.1f} MB; missing: {stats['missing']}")

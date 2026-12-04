@@ -12,7 +12,9 @@ Rules (same as the hand-curated data):
     fields that are not stated stay empty, nothing is guessed (Wi-Fi/BT versions are derived later by
     features.py from the SoC datasheet and labelled as such);
   * a candidate is accepted only when the page names an ESP32 SoC AND a built-in display with a size or
-    resolution; everything else is reported as skipped with the reason;
+    resolution AND a verified official product photo could be fetched; everything else is reported as
+    skipped with the reason (no board is written without a photo);
+  * ids listed in data/curated/excluded.json are never added (or re-added);
   * de-duplicated against every existing model id / name / alias / SKU / source URL (Guition, curated, auto);
   * hand-curated files (data/curated/boards/) are never touched – auto entries live in data/auto/boards/
     and build_site.py ignores an auto entry whose model already exists elsewhere.
@@ -21,6 +23,8 @@ import argparse, datetime, glob, json, os, re, sys
 from urllib.parse import urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from exclude import is_excluded
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ADIR = os.path.join(ROOT, 'data/auto/boards')
@@ -271,6 +275,24 @@ def _model(key, url, soup, title):
     return t[:80] or slug
 
 
+def _ws_pretty(slug):
+    """Shop slug 'esp32-s3-lcd-7b' → official photo name 'ESP32-S3-LCD-7B'."""
+    segs = []
+    for part in slug.split('-'):
+        pl = part.lower()
+        if pl.startswith('esp32') or pl in ('lcd', 'amoled', 'oled', 'wifi6', 'p4', 's3', 's31', 'c6', 'c5', 'c3'):
+            segs.append('ESP32' if pl == 'esp32' else part.upper())
+        elif pl == 'touch':
+            segs.append('Touch')
+        elif re.match(r'^\d+(\.\d+)?[a-z]$', pl):
+            segs.append(part.upper())
+        else:
+            segs.append(part)
+    if segs and segs[0].lower().startswith('esp'):
+        segs[0] = segs[0].upper()
+    return '-'.join(segs)
+
+
 def _img(key, url, soup):
     cands = []
     og = soup.find('meta', property='og:image') or soup.find('meta', attrs={'name': 'og:image'})
@@ -281,10 +303,35 @@ def _img(key, url, soup):
                 cands.insert(0, re.sub(r'/image/\d+x\d+/', '/image/800x800/', m))
             elif re.search('/' + re.escape(slug) + r'-\d+(_\d+)*\.(jpg|png)$', m):   # e.g. '<slug>-2.jpg' (never another product's slug)
                 cands.append(re.sub(r'/image/\d+x\d+/', '/image/800x800/', m))
+        # official Chinese shop photos (same company; reachable when www.waveshare.com is behind CF)
+        for m in re.findall(r'https://www\.waveshare\.net/photo/development-board/[^"\' ]+\.(?:jpg|png|webp)', str(soup)):
+            if re.search(re.escape(slug) + r'-\d+\.(jpg|png|webp)$', m, re.I) or slug.lower().replace('.', '') in m.lower().replace('.', ''):
+                (cands.insert(0, m) if re.search(r'-1\.(jpg|png|webp)$', m, re.I) else cands.append(m))
+        pretty = _ws_pretty(slug)
+        names = [pretty]
+        if 'Touch' not in pretty and 'LCD' in pretty:
+            names.append(pretty.replace('-LCD-', '-Touch-LCD-'))
+        if '-Touch-LCD-' in pretty:
+            names.append(pretty.replace('-Touch-LCD-', '-LCD-'))
+        for folder in names:
+            for name in names:
+                cands.append(f'https://www.waveshare.net/photo/development-board/{folder}/{name}-1.jpg')
     if og and og.get('content'):
         cands.append(urljoin(url, og['content'].split('?')[0] if key == 'lilygo' else og['content']))
     if key == 'm5stack':
-        cands += [urljoin(url, i.get('src')) for i in soup.find_all('img') if i.get('src') and 'static-cdn.m5stack.com/resource/docs/products' in i.get('src') and 'img-' in i.get('src')]
+        slug = urlsplit(url).path.rstrip('/').rsplit('/', 1)[-1]
+        slug_flat = re.sub(r'[^a-z0-9]', '', slug.lower())
+        for i in soup.find_all('img'):
+            src = i.get('src') or i.get('data-src') or ''
+            if not src:
+                continue
+            sl = src.lower()
+            if 'static-cdn.m5stack.com/resource/docs/products' in src and 'img-' in src:
+                cands.append(urljoin(url, src.split('?')[0]))
+            flat = re.sub(r'[^a-z0-9]', '', sl)
+            if slug_flat and slug_flat in flat:
+                if 'product_pics' in sl or 'm5stack-doc.oss-cn-shenzhen.aliyuncs.com' in sl:
+                    cands.insert(0, urljoin(url, src.split('?')[0]))
     for u in dict.fromkeys(cands):
         u = u.replace(' ', '%20')
         if u.startswith('//'): u = 'https:' + u
@@ -470,10 +517,12 @@ def run(dry_run=False, vendors=None, urls=None, log=print, include_auto=True):
             b, why = extract(u, key)
             if not b:
                 skipped.append((VENDORS[key]['vendor'], u, why)); log(f'  skip {u}: {why}'); continue
+            if is_excluded(id=b['id'], model=b['model']):
+                skipped.append((VENDORS[key]['vendor'], u, 'excluded (no photo)')); log(f'  skip {u}: excluded (no photo)'); continue
             if b['id'] in ids or norm(b['model']) in names:
                 skipped.append((VENDORS[key]['vendor'], u, f'duplicate of existing model {b["model"]}')); continue
             if not b['images']:
-                b['notes'].append('No product photo could be verified on the page.')
+                skipped.append((VENDORS[key]['vendor'], u, 'no official product photo')); log(f'  skip {u}: no official product photo'); continue
             ids.add(b['id']); names.add(norm(b['model']))
             out.setdefault(key, []).append(b)
             added.append((VENDORS[key]['vendor'], b['model'], u))

@@ -3,9 +3,11 @@
 Inputs: data/raw/{guition_table,guition_products,archives,docs_text}.json, data/curated/*.json
 Outputs: site/data/models.json, site/data/archives.json, site/data/docs.json, site/data/meta.json
 """
-import json, os, re, hashlib, datetime, collections
+import json, os, re, hashlib, datetime, collections, sys
 from urllib.parse import urlsplit, unquote
 import requests
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+from exclude import is_excluded, omit_archive, omit_slugs, purge_dropped_files
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'site')
@@ -467,6 +469,9 @@ def main():
         vslug = vf['slug']
         for b in vf['boards']:
             mid = b['model']
+            if is_excluded(id=b.get('id'), model=mid):
+                print('  skipped (excluded):', b.get('id') or mid)
+                continue
             if auto and (mid in models or b['id'] in ids_seen):
                 print('  auto board skipped (already in catalog):', mid)
                 continue
@@ -507,6 +512,10 @@ def main():
                 e['auto_added'] = b.get('auto', {}).get('added') or True
 
     # ---------------------------------------------------------- normalize
+    for mid in [k for k in models if is_excluded(model=k) or is_excluded(id=models[k].get('id'))]:
+        print('  dropped excluded model:', mid)
+        del models[mid]
+
     out = []
     pdf_paths = [f['hosted'] for e in models.values() for f in e['files'] if f.get('hosted', '') and f['hosted'].startswith('files/guition/')]
     dmap = dedupe_files(pdf_paths)
@@ -686,26 +695,35 @@ def main():
 
     os.makedirs(os.path.join(SITE, 'data'), exist_ok=True)
     json.dump(out, open(os.path.join(SITE, 'data/models.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    # archives list for the downloads page
+    # archives list for the downloads page (omit archives that belonged only to excluded no-photo boards)
+    dropped = omit_slugs(archives)
     arch_out = []
     for a in archives:
+        if omit_archive(a.get('name')):
+            continue
+        models_left = [m for m in sorted(set(assigned.get(a['name'], []))) if not is_excluded(model=m)]
         arch_out.append({k: a.get(k) for k in ('slug', 'name', 'dir', 'path', 'size', 'url', 'type', 'manifest', 'hosted', 'hosted_archive', 'stats', 'error', 'created_at')}
-                        | {'models': sorted(set(assigned.get(a['name'], [])))})
+                        | {'models': models_left})
     json.dump(arch_out, open(os.path.join(SITE, 'data/archives.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    # docs list (for docs search)
-    slug2models = {a['slug']: sorted(set(assigned.get(a['name'], []))) for a in archives}
-    docs = [{'id': i, 'a': d['archive'], 'p': d['path'], 'b': d.get('blob') or '', 'u': d.get('url') or '', 't': d['text']} for i, d in enumerate(docs_text)]
+    # docs list (for docs search) — drop text from omitted archives
+    slug2models = {a['slug']: [m for m in sorted(set(assigned.get(a['name'], []))) if not is_excluded(model=m)]
+                   for a in archives if not omit_archive(a.get('name'))}
+    docs = [{'id': i, 'a': d['archive'], 'p': d['path'], 'b': d.get('blob') or '', 'u': d.get('url') or '', 't': d['text']}
+            for i, d in enumerate(d for d in docs_text if d.get('archive') not in dropped)]
     json.dump(docs, open(os.path.join(RAW, 'docs_for_index.json'), 'w'), ensure_ascii=False)
     fields = [k for k in FIELD_LABELS]
     meta = {'generated': now, 'counts': dict(collections.Counter(r['vendor'] for r in out)), 'models': len(out),
-            'archives': len(archives), 'archive_bytes': sum(a['size'] for a in archives),
+            'archives': len(arch_out), 'archive_bytes': sum(a['size'] for a in arch_out),
             'hosted_blobs': len(os.listdir(os.path.join(SITE, 'docs/b'))) if os.path.isdir(os.path.join(SITE, 'docs/b')) else 0,
             'field_labels': FIELD_LABELS, 'slug2models': slug2models,
             'sources': ['https://www.guition.com/model-selection', 'https://www.guition.com/sk/model-selection', 'https://www.guition.com/sitemap.xml',
                         'https://pan.jczn1688.com/', 'https://www.waveshare.com/', 'https://docs.waveshare.com/']}
     json.dump(meta, open(os.path.join(SITE, 'data/meta.json'), 'w'), ensure_ascii=False, indent=1)
     print('models', len(out), meta['counts'])
-    print('unassigned archives', [a['name'] for a in archives if not assigned.get(a['name'])])
+    print('unassigned archives', [a['name'] for a in arch_out if not a.get('models')])
+    n = purge_dropped_files()
+    if n:
+        print('purged', len(n), 'excluded-only site files')
 
 
 if __name__ == '__main__':

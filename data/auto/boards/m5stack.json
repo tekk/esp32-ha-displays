@@ -1278,7 +1278,10 @@
      "1x USB-A (USB Host, DC 5V output)"
     ]
    ],
-   "images": [],
+   "images": [
+    "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1302/C157_CoreP4X_main_pictures_01.jpg",
+    "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1302/C157_CoreP4X_main_pictures_02.jpg"
+   ],
    "files": [
     {
      "name": "CoreP4X_SCH_20261112.pdf",
@@ -1288,8 +1291,7 @@
    ],
    "links": [],
    "notes": [
-    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed.",
-    "No product photo could be verified on the page."
+    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
    ],
    "auto": {
     "added": "2026-11-24",
@@ -2235,7 +2237,9 @@
      "1 x USB Type-C Cable (20cm)"
     ]
    ],
-   "images": [],
+   "images": [
+    "https://static-cdn.m5stack.com/resource/docs/static/assets/img/product_pics/core/minicore/m5stick/m5stick_04.webp"
+   ],
    "files": [],
    "links": [
     {
@@ -2245,8 +2249,7 @@
     }
    ],
    "notes": [
-    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed.",
-    "No product photo could be verified on the page."
+    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
    ],
    "auto": {
     "added": "2026-11-24",

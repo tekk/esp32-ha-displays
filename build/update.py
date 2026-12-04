@@ -332,7 +332,8 @@ def step_waveshare():
 def step_vendors():
     """Discover new ESP32 display boards on the vendor sites and ADD them automatically (build/autoadd.py):
     official product page → verbatim specs (unknown = empty) → photo → data/auto/boards/<vendor>.json.
-    Non-ESP32 / display-less / kit pages and duplicates are skipped with a reason. --dry-run only reports."""
+    Non-ESP32 / display-less / kit pages, duplicates, boards without a verified photo, and ids in
+    data/curated/excluded.json are skipped with a reason (they are never re-added). --dry-run only reports."""
     import autoadd
     seen_f = os.path.join(AUTO, 'autoadd_seen.json')
     seen = jload(seen_f, {}) if os.path.exists(seen_f) else {}
@@ -340,8 +341,10 @@ def step_vendors():
     STATS['auto_added'] = [{'vendor': v, 'model': m, 'url': u} for v, m, u in added]
     STATS['auto_skipped'] = [{'vendor': v, 'url': u, 'reason': r} for v, u, r in skipped if seen.get(u) != r]   # only new / changed reasons
     STATS['auto_skipped_total'] = len(skipped)
+    STATS['auto_skipped_no_photo'] = [{'vendor': v, 'url': u, 'reason': r} for v, u, r in skipped
+                                      if 'photo' in r or r.startswith('excluded')]
     log(f'vendors: {len(added)} board(s) {"would be " if A.dry_run else ""}auto-added, {len(skipped)} candidate(s) skipped '
-        f'({len(STATS["auto_skipped"])} new since the last run)')
+        f'({len(STATS["auto_skipped"])} new since the last run, {len(STATS["auto_skipped_no_photo"])} no photo / excluded)')
     # curated / auto source pages still alive?
     sources = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'data/curated/boards/*.json'))):
@@ -497,7 +500,7 @@ def finish():
           f"| New boards | {len(STATS['new_boards'])} |", f"| New files | {len(STATS['new_files'])} |",
           f"| Changed files | {len(STATS['changed_files'])} |", f"| Removed upstream (kept) | {len(STATS['removed_upstream'])} |",
           f"| New community repos | {len(STATS['new_repos'])} |", f"| Updated mirrored repos | {len(STATS['updated_repos'])} |",
-          f"| Waveshare candidates (manual) | {len(STATS['waveshare_candidates'])} |", f"| Boards auto-added from vendor sites | {len(STATS.get('auto_added', []))} |", f"| Candidates skipped (new reasons) | {len(STATS.get('auto_skipped', []))} |", f"| Release assets uploaded | {len(STATS['uploaded_assets'])} |",
+          f"| Waveshare candidates (manual) | {len(STATS['waveshare_candidates'])} |", f"| Boards auto-added from vendor sites | {len(STATS.get('auto_added', []))} |", f"| Candidates skipped (new reasons) | {len(STATS.get('auto_skipped', []))} |", f"| Skipped (no photo / excluded) | {len(STATS.get('auto_skipped_no_photo', []))} |", f"| Release assets uploaded | {len(STATS['uploaded_assets'])} |",
           f"| Errors | {len(STATS['errors'])} |", '']
     def sec(title, items, fmt):
         if items:
@@ -511,7 +514,8 @@ def finish():
     sec('Waveshare products to curate', STATS['waveshare_candidates'], str)
     sec('Boards auto-added (data/auto/boards/ – verbatim from the official page, please review)' + (' – DRY RUN, nothing written' if A.dry_run else ''),
         STATS.get('auto_added', []), lambda x: f"[{x['vendor']}] {x['model']} – {x['url']}")
-    sec('Skipped candidates (not an ESP32 display board / duplicate / unparseable)', STATS.get('auto_skipped', []), lambda x: f"[{x['vendor']}] {x['url']} – {x['reason']}")
+    sec('Skipped candidates (not an ESP32 display board / duplicate / unparseable / no photo / excluded)', STATS.get('auto_skipped', []), lambda x: f"[{x['vendor']}] {x['url']} – {x['reason']}")
+    sec('Skipped (no official product photo, or excluded id)', STATS.get('auto_skipped_no_photo', []), lambda x: f"[{x['vendor']}] {x['url']} – {x['reason']}")
     sec('Errors', STATS['errors'], str)
     sec('Warnings', STATS['warnings'], str)
     if STATS['commit']:
@@ -551,7 +555,12 @@ def main():
         return
     after = model_ids()
     models = {m['model']: m for m in jload('site/data/models.json')}
-    STATS['new_boards'] += [{'model': m, 'vendor': models[m]['vendor'], 'source': 'rebuild'} for m in sorted(after - before)]
+    try:
+        from exclude import is_excluded
+    except Exception:
+        is_excluded = lambda **kw: False
+    STATS['new_boards'] += [{'model': m, 'vendor': models[m]['vendor'], 'source': 'rebuild'}
+                            for m in sorted(after - before) if m in models and not is_excluded(model=m, id=models[m].get('id'))]
     STATS['removed_boards'] = sorted(before - after)
     # commit only when something besides the timestamp in meta.json changed
     st = run(['git', 'status', '--porcelain'], quiet=True).stdout.splitlines()

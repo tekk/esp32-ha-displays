@@ -1,0 +1,93 @@
+{
+ "_comment": "Boards omitted from the catalog. build_site.py, autoadd.py and update.py skip these ids so they are not regenerated. reason 'no photo' = no official product photo or official-archive diagram of that exact board could be verified. drop_archives/drop_files/drop_manifests are removed from the published site (release assets are never deleted).",
+ "boards": [
+  {
+   "id": "4-3inch-8080-module-ssd1963",
+   "model": "4.3inch_8080_Module_SSD1963",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "4.3inch_8080_Module_SSD1963.zip"
+   ],
+   "drop_files": [
+    "files/archives/parallel-port-display-module-4-3inch-8080-module-ssd1963.zip"
+   ],
+   "drop_manifests": [
+    "data/manifests/parallel-port-display-module-4-3inch-8080-module-ssd1963.json"
+   ]
+  },
+  {
+   "id": "5-0inch-8080-module-ssd1963",
+   "model": "5.0inch_8080_Module_SSD1963",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "5.0inch_8080_Module_SSD1963.zip"
+   ],
+   "drop_files": [
+    "files/archives/parallel-port-display-module-5-0inch-8080-module-ssd1963.zip"
+   ],
+   "drop_manifests": [
+    "data/manifests/parallel-port-display-module-5-0inch-8080-module-ssd1963.json"
+   ]
+  },
+  {
+   "id": "7-0inch-8080-module-ssd1963",
+   "model": "7.0inch_8080_Module_SSD1963",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "7.0inch_8080_Module_SSD1963.zip"
+   ],
+   "drop_files": [
+    "files/archives/parallel-port-display-module-7-0inch-8080-module-ssd1963.zip"
+   ],
+   "drop_manifests": [
+    "data/manifests/parallel-port-display-module-7-0inch-8080-module-ssd1963.json"
+   ]
+  },
+  {
+   "id": "jc1216a018n",
+   "model": "JC1216A018N",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "JC1216A018N Spec.pdf"
+   ],
+   "drop_files": [
+    "files/pan/bare-screen-jc1216a018n-spec.pdf"
+   ]
+  },
+  {
+   "id": "jc2432a024n",
+   "model": "JC2432A024N",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "JC2432A024N.pdf"
+   ],
+   "drop_files": [
+    "files/pan/bare-screen-jc2432a024n.pdf"
+   ]
+  },
+  {
+   "id": "jc2432a028n",
+   "model": "JC2432A028N",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "drop_archives": [
+    "JC2432A028N.pdf"
+   ],
+   "drop_files": [
+    "files/pan/bare-screen-jc2432a028n.pdf"
+   ]
+  },
+  {
+   "id": "jc2424w513",
+   "model": "JC2424W513",
+   "vendor": "Guition",
+   "reason": "no photo",
+   "note": "ZIP contains schematics, flash-tool screenshots and TF wallpapers, not a product photo of this board. The files-v1 release asset hmi-display-jc2424w513.zip and the shared W5-series snapshot are left in place."
+  }
+ ]
+}

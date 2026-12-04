@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-24T02:16:14+01:00",
+ "generated": "2026-12-04T12:33:51+01:00",
  "counts": {
-  "Guition": 97,
+  "Guition": 90,
   "LilyGO": 28,
   "M5Stack": 39,
   "Waveshare": 78,
@@ -10,10 +10,10 @@
   "DFRobot": 1,
   "Seeed Studio": 8
  },
- "models": 280,
- "archives": 60,
- "archive_bytes": 8741910129,
- "hosted_blobs": 9188,
+ "models": 273,
+ "archives": 54,
+ "archive_bytes": 8724606466,
+ "hosted_blobs": 9174,
  "field_labels": {
   "vendor": "Vendor",
   "category": "Category",
@@ -100,15 +100,6 @@
   "sensors": "Other sensors"
  },
  "slug2models": {
-  "bare-screen-jc1216a018n-spec": [
-   "JC1216A018N"
-  ],
-  "bare-screen-jc2432a024n": [
-   "JC2432A024N"
-  ],
-  "bare-screen-jc2432a028n": [
-   "JC2432A028N"
-  ],
   "bare-screen-jc3248a035n": [
    "JC3248A035C"
   ],
@@ -203,9 +194,7 @@
   "hmi-display-jc1060p470c-i-w-y": [
    "JC1060P470C_I_W_Y"
   ],
-  "hmi-display-jc2424w513": [
-   "JC2424W513"
-  ],
+  "hmi-display-jc2424w513": [],
   "hmi-display-jc2432w328": [
    "JC2432W328C",
    "JC2432W328N"
@@ -285,15 +274,6 @@
    "JC3636W518C_I_Y"
   ],
   "pc-monitor-pc-monitor": [],
-  "parallel-port-display-module-4-3inch-8080-module-ssd1963": [
-   "4.3inch_8080_Module_SSD1963"
-  ],
-  "parallel-port-display-module-5-0inch-8080-module-ssd1963": [
-   "5.0inch_8080_Module_SSD1963"
-  ],
-  "parallel-port-display-module-7-0inch-8080-module-ssd1963": [
-   "7.0inch_8080_Module_SSD1963"
-  ],
   "spi-display-module-1-28inch-spi-module-gc9a01": [
    "JC2424S012N_I"
   ],

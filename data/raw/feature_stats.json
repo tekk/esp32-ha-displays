@@ -1,6 +1,6 @@
 {
- "models": 280,
- "with_features": 275,
+ "models": 273,
+ "with_features": 272,
  "by_feature": {
   "disp-spi": 67,
   "touch-cap": 148,
@@ -25,7 +25,7 @@
   "disp-rgb": 43,
   "relay": 3,
   "disp-dsi": 21,
-  "disp-8080": 7,
+  "disp-8080": 4,
   "thread": 38,
   "zigbee": 38,
   "matter": 38,

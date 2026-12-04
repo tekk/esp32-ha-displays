@@ -2350,12 +2350,14 @@
      "Lithium battery charge indicator, lights up when charging, off when fully charged (the light status is uncertain when the battery is not connected)"
     ]
    ],
-   "images": [],
+   "images": [
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-DualEye-Touch-LCD-1.28/ESP32-S3-DualEye-Touch-LCD-1.28-1.jpg",
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-DualEye-Touch-LCD-1.28/ESP32-S3-DualEye-Touch-LCD-1.28-2.jpg"
+   ],
    "files": [],
    "links": [],
    "notes": [
-    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed.",
-    "No product photo could be verified on the page."
+    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
    ],
    "auto": {
     "added": "2026-11-24",
@@ -4549,12 +4551,14 @@
      "DONE – Lithium battery charging completed indicator"
     ]
    ],
-   "images": [],
+   "images": [
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-7B/ESP32-S3-LCD-7B-1.jpg",
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-7B/ESP32-S3-LCD-7B-2.jpg"
+   ],
    "files": [],
    "links": [],
    "notes": [
-    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed.",
-    "No product photo could be verified on the page."
+    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
    ],
    "auto": {
     "added": "2026-11-24",
@@ -6644,12 +6648,14 @@
      "IPEX1 connector"
     ]
    ],
-   "images": [],
+   "images": [
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.46B/ESP32-S3-Touch-LCD-1.46B-1.jpg",
+    "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.46B/ESP32-S3-Touch-LCD-1.46B-2.jpg"
+   ],
    "files": [],
    "links": [],
    "notes": [
-    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed.",
-    "No product photo could be verified on the page."
+    "Auto-added by the monthly scraper on 2026-11-24 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
    ],
    "auto": {
     "added": "2026-11-24",

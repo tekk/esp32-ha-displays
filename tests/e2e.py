@@ -321,7 +321,7 @@ ok = (not errors and not bad and not external and res.get('hover_visible') and r
       and not res.get('mobile_tap_tooltip') and not res.get('mobile_tap_hover') and not res.get('mobile_table_tap_tooltip')
       and not res.get('mobile_list_icon_clickable') and res.get('mobile_drawer_open') and res.get('mobile_facets_in_drawer', 0) >= 5
       and res.get('mobile_facets_lazy') == 0 and res.get('mobile_chip', 0) >= 1 and res.get('mobile_badge')
-      and res.get('mobile_footer_outer_details') == 1 and res.get('mobile_footer_details_open') == 0 and res.get('mobile_footer_dir_links') == 280
+      and res.get('mobile_footer_outer_details') == 1 and res.get('mobile_footer_details_open') == 0 and res.get('mobile_footer_dir_links') == len(ms)
       and res.get('mobile_header_sticky') == 'static' and (res.get('mobile_first_row_top') or 999) <= 420
       and res.get('mobile_table_in_wrap') and res.get('mobile_files_stacked')
       and not ov_fail)

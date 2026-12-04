@@ -1,1170 +1,1142 @@
 {
 "": [
-"649a6d6a3b8c7de9",
-"2026-11-24"
+"02b324f38f327000",
+"2026-12-04"
 ],
 "about.html": [
 "69a1f5ee30ca9c0e",
-"2026-11-24"
+"2026-12-04"
 ],
 "docs.html": [
 "7a72c23d36276964",
-"2026-11-24"
+"2026-12-04"
 ],
 "files.html": [
 "772909d25fa2a749",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2424s012c-i/": [
 "f5ebe17afb7fbedd",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2424s012c-i-y-b/": [
 "d4bfce0792b924d8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2424s012c-i-y-w/": [
 "c49aaad578a0708d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2424s012n-i/": [
 "eaa2533a4694c6a0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2424s012n-i/": [
 "9913d58b25337fdd",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1216s018n/": [
 "677d9b13a56f3507",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636f118c-i-yr/": [
 "2a71b7628166354e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636f118c-i-yr1/": [
 "f4dad5b5349762b8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636f318c-i-y1-bu/": [
 "39f4a2613012f580",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636f318c-i-y1-gy/": [
 "39dc079baaae5a33",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636f318c-i-y1-rd/": [
 "950e6765fc8d36e3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k518c-i-yr1/": [
 "b8b8709317176536",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636w518c-i-y/": [
 "608c97a19876fa61",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k518c-i-yr/": [
 "bbd568d3589e6f4d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-bu/": [
 "bc3f868caed61ca3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-gy/": [
 "0536ade1fe3b1e5c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-rd/": [
 "b60642ca667fc8b2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-y1-bu/": [
 "f9246e688392495d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-y1-gy/": [
 "283dbc6b983cd89c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3636k718c-i-y1-rd/": [
 "a7865238660a7266",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-1732s019n-i/": [
 "409a494267d46c34",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s022/": [
 "eeca149423bc8640",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s024c/": [
 "6d54a78e6b91c3de",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s024n/": [
 "5d7c7a78b39dcd22",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s024r/": [
 "e8cfca2d2b88dbdf",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432s024n/": [
 "e04591ea76ff8039",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432s024r/": [
 "6609eb78076f54a6",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s028r/": [
 "0e10e0317e8a682c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432s028n/": [
 "fb1cc416143acd9d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432s028r/": [
 "c1a88ea9d573e5fb",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432w328c/": [
 "3ecc03aa0171ac10",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc2432w328n/": [
 "0d983c5a02a5dec1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s032c-i/": [
 "688de2b235a8f53d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s032n-i/": [
 "d052364319cca443",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-2432s032r-i/": [
 "7d0c0ee6b487a555",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-3248s035c/": [
 "c0a9a1de799c1848",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-3248s035r/": [
 "a73e940e478404e6",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3248a035c/": [
 "1c5d9cec3c167433",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3248s035c/": [
 "2573a93164c1a3ec",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3248s035n/": [
 "f30a72b7700dd940",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3248s035r/": [
 "169919dc7e2111f9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc3248w535c-i-y/": [
 "93b3e7214e1dec05",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4848s040c-i/": [
 "b95d30bef5855d55",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4848s040c-i-y-1/": [
 "04bdda8ed420237a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4848s040c-i-y-3/": [
 "7436f467d42d6db3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4848b040c-i/": [
 "5796a2812392e7c1",
-"2026-11-24"
-],
-"board/4-3inch-8080-module-ssd1963/": [
-"77cfa3d2546b5ffd",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4827s043c/": [
 "7eaf4e6c6e7f977e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4827s043n/": [
 "b62fde777c25e3b2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-4827s043r/": [
 "851ad03de33986c3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-8048s043c-i/": [
 "0bdd944e3662c9db",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827b043c/": [
 "71e214f2ed2e055f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827b043n/": [
 "3fa0e917ef4ea779",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827b043r/": [
 "3aa13557fa2369c3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827q043n-i/": [
 "cfb2e2839a637b23",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827q343c-i/": [
 "20165ab2610179be",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827q343n-i/": [
 "506407da3aa98c8f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827w543c-i/": [
 "78e74f0ae1651810",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827w543n-i/": [
 "70491155bb501d64",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4827w543r-i/": [
 "8db06663e4e989c8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4880p443c-i-w/": [
 "a3884fa6eee35f03",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc4880p443c-i-w-y/": [
 "f5271af364fe45f8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b043c-i/": [
 "828c0513ec6da66f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b043n/": [
 "62004b3227dc2959",
-"2026-11-24"
-],
-"board/5-0inch-8080-module-ssd1963/": [
-"611f756e5b73acb2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-8048s050c-i/": [
 "c196ba4b9730d14b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-8048s050n-i/": [
 "b3ff0c91dd10b542",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b050c-i/": [
 "17c7eee7555e2100",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b050n-i/": [
 "7e8019b227806b44",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048f550c-i-w-y/": [
 "ba01b0a9b8018db9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048q350c-i/": [
 "2c5b6f6c480f93d4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048q350c-i-w/": [
 "9f026ee215622bcf",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048q350n-i/": [
 "3a46d2a254a28028",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048q350n-i-w/": [
 "a38e8f2c4006f997",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048w550c-i/": [
 "a4e3a3a991de86cf",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048w550n-i/": [
 "48360ac1a306b99e",
-"2026-11-24"
-],
-"board/7-0inch-8080-module-ssd1963/": [
-"fab70b34e30a351c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-8048s070c/": [
 "ba0513c8bc3ef401",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/esp32-8048s070n/": [
 "5fa95db95940c1a4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060f570c-i-w/": [
 "c5cf61f57f8db4bf",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060f570c-i-w-y/": [
 "60a031792df7a69f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060m070c-i/": [
 "ad7d620f31f85e73",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060m070n-i/": [
 "212591c8552bfe27",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060p470c-i-w/": [
 "95a725f5a9f4b27d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060p470c-i-w-y/": [
 "4a45b43931ba96fa",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060q370c-i/": [
 "7b38604c3bf09be2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc1060q370n-i/": [
 "0b2a31cdceb3d502",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b070c/": [
 "b39a2739868addc6",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8048b070n/": [
 "6dc3194cf5f4ffd0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8012p4a1c-i-w-y/": [
 "b574db51bfeabada",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc8012p4a1c-i-w-y1/": [
 "b0d87e43c34e6158",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc-esp32p4-m3-c6/": [
 "2175c28e454843b3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/jc-esp32p4-m3-dev/": [
 "b70fda399d4bb3a7",
-"2026-11-24"
-],
-"board/jc1216a018n/": [
-"1799f23a2d9048ac",
-"2026-11-24"
-],
-"board/jc2424w513/": [
-"d3d2c0589c12e0e6",
-"2026-11-24"
-],
-"board/jc2432a024n/": [
-"c9463efdaa3ccc3f",
-"2026-11-24"
-],
-"board/jc2432a028n/": [
-"6de10992669d1d0a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-circle-s3/": [
 "394ae3d166c94813",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-atoms3/": [
 "5a7a4c6b14cbbd65",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-atoms3r/": [
 "3484ec8a85370096",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-0-85/": [
 "77c50e0793e6e456",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-0-85/": [
 "ad481d2c405f26d9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-qt-pro/": [
 "9d5d2b9bfd67ddb1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-stickc/": [
 "6650bc8e7d59cce0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-dongle-s3/": [
 "a52708184138f46e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-dongle-s3-plus/": [
 "e34c154303a11c00",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cardputer/": [
 "78d685dc4e531280",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cardputer-v1-1/": [
 "0e5123d0d3e89a0a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cardputer-adv/": [
 "ec6a8889ec84c536",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-dinmeter/": [
 "7d713298a0b0e2d5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-stickc-plus2/": [
 "37434d0203b7df74",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-stickc-plus/": [
 "98c070b6e91d6381",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-stickc-plus-se/": [
 "5099cbbd45258e99",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-sticks3/": [
 "681c678c79d8ab21",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-stickt2/": [
 "f77cd74869fbb319",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display/": [
 "b739696b4b47fef5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-encoder-pro/": [
 "351eade6c7bc8eb2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-rotary-1-28/": [
 "2c87562e5b6ff511",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-dial/": [
 "f3e75e01e845b6b9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-dial-v1-1/": [
 "e474fd2d79831116",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-28/": [
 "b1dd7f77a5048416",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-touch-lcd-1-28/": [
 "bb613dfc45c36eb7",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-dualeye-touch-lcd-1-28/": [
-"a5a8ecf104ec0b23",
-"2026-11-24"
+"5f326f5c1c41ee0d",
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-28/": [
 "b5baf88f83f36338",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-28-b/": [
 "9790defb870720a4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-28/": [
 "fc4957336fd992ce",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-28-b/": [
 "447425fed984f136",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-3/": [
 "a3b729ab393319de",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-3/": [
 "29373430c9cb0793",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-m5stick/": [
-"e6f9be255dd55b72",
-"2026-11-24"
+"9ac9acc3d475683e",
+"2026-12-04"
 ],
 "board/m5stack-vameter/": [
 "1d5bcf0bea40f76a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-32/": [
 "4f1abe657c286628",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-43/": [
 "b17cfe399968b96a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-43c/": [
 "9c9f11bee1120b41",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-46b/": [
-"19b3f035bf5c0422",
-"2026-11-24"
+"bae442395dba72b4",
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-47/": [
 "6f79afa677ab36d2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-touch-lcd-1-47/": [
 "7ae6f8493c45c469",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-47/": [
 "b569c433cfdb7e71",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-47b/": [
 "c77f202935c894a1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-47/": [
 "11345cefab4e4c26",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-coreink/": [
 "58c1b2e6133ad21b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-54/": [
 "602770ceac0117fc",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-54/": [
 "780d64fd34198b05",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-wrist-e-paper-1-54-inch-display/": [
 "5124a0acbbf91b65",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-64/": [
 "e2b2f8cc98d0b8bc",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-69/": [
 "c90b8b77b190b135",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-touch-lcd-1-69/": [
 "8bfe3b95146750fb",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-69/": [
 "c25060576edb94b1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-69/": [
 "3eb64db293f17c75",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-knob-touch-amoled-1-75/": [
 "2565df594c6b3be5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-75/": [
 "c5ea7111c3ae6726",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-75c/": [
 "b72c7fcbf75519c1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-knob-touch-lcd-1-8/": [
 "a12e6fa26fe4a16e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-1-8/": [
 "1a861db699816e48",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-touch-lcd-1-83/": [
 "6b2594c7a5f79ea5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-83/": [
 "c51beb1f41f8ecab",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-85/": [
 "2f77036dd8fa09ee",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-85b/": [
 "4b84a98d69d27df0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-1-85c/": [
 "ddaa12ccc3b6f24e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-1-9/": [
 "67db5975f6567196",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-1-9/": [
 "d670acf9fde01a46",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-c5/": [
 "8aeab095efdba64f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-s3/": [
 "21b204de1ad7335f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-amoled-1-91/": [
 "34ee1fc64b987af5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-s3-amoled/": [
 "871f49dc0aed9a11",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-basic-v2-7/": [
 "9f519c46ebd95a39",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core-metal/": [
 "c439214aad300ec2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core2/": [
 "16abcc1663f526d4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core2-for-aws/": [
 "1e33e056654b1c77",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core2-for-aws-v1-3/": [
 "0f04ec85cbeb068d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core2-v1-1/": [
 "5dd983efbcc9795e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-core2-v1-3/": [
 "f5aadb7fc4ca1156",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cores3/": [
 "63f31538d9b4b0f8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cores3-se/": [
 "5f3eb29b0bded8ee",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cores3-thread-br/": [
 "a007663ebac28047",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-cores3-lite/": [
 "7529133482d10f3c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-2/": [
 "a6a53a54378a70b9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-2/": [
 "7d2daa4b3ce6f32b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-tough/": [
 "1d1d1e3fabf7a2e8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-amoled-ai-camera/": [
 "9cbc0e7651abad0d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-2-06/": [
 "0adb7889f77f66c0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-rotary-2-1/": [
-"8e0bf73bed7ef546",
-"2026-11-24"
+"d50e886d02c35997",
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-2-1/": [
 "383a9a27df386ee4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-rotary-2-1/": [
 "27cbb546e31502f7",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-rgb/": [
 "f3a471a025a56780",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-2-13-quad-color-eink-epaper/": [
 "e1ced44d1ec9aab3",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t5-v2-4/": [
 "5fc3b1ff735bc293",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-2-16/": [
 "64bc5d8b13f8839a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-s3-pro/": [
 "eb5b19dbcd125d05",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-2-4-basic/": [
 "792d46ecd5f13b13",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-2-4/": [
 "ef186857bb8a3963",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-lite-esp32-s3-spi-resistive-touch-2-4-st7789/": [
 "9abb7cf8520844fa",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-amoled-2-41/": [
 "0b2d8de601838827",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t4-s3/": [
 "5f43ef3b666f6418",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-corep4x/": [
-"1cf5661ea4ec1470",
-"2026-11-24"
+"0e2d7041e456f39b",
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-lcd-2-73/": [
 "bf3f09090a22bc33",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-2-8-basic/": [
 "10ebcf5bca5501d8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-2-8/": [
 "f1dcd1b5641aa754",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-c6-touch-lcd-2-8/": [
 "0e0603c2ec054407",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-2-8/": [
 "04e56e6dca742b3c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-2-8b/": [
 "76ff3141595e5df0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-2-8c/": [
 "04fdc46c7eaf7d4d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-ai-esp32s3-2-8-tft-st7789v/": [
 "40d0d52a0ca588fb",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-deck/": [
 "c8090512324ae625",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-deck-plus/": [
 "986975b1a077f83f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/dfrobot-unihiker-k10/": [
 "bcd87507b7e3e7d7",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-deck-max/": [
 "4189f0196c4cb000",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-deck-pro/": [
 "a3668d92aa0a18c2",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-3-16/": [
 "1e1b033664b8b348",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-parallel-tft-3-16-st7701s/": [
 "894472dfd75cd0aa",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/": [
 "16a665fb8654d85b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-s3-long/": [
 "56e8a00e0fe2d9d1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-3-49/": [
 "4125f06f1d4e11f0",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-3-5-basic/": [
 "2fa5a63d5770a5ae",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-3-5/": [
 "d2c20015f259f8d1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-esp-terminal-3-5/": [
 "1da675b21b78b82d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-3-5/": [
 "9ab1d3f7167fb81d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-3-5/": [
 "32d727aa306ff28d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-3-5b/": [
 "26c4d918a6a25fce",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-parallel-3-5/": [
 "3874cef09c63ab36",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-mauwb-spi-tft-touch-3-95-st7796/": [
 "82d96297e0de3ef4",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-lite-esp32-s3-spi-resistive-touch-3-95-st7796/": [
 "ca7398f82b99fedc",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-sensecap-indicator-d1/": [
 "70652e0907cf4622",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-sensecap-indicator-d1l/": [
 "e1f5b4260f7e5f1b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-sensecap-indicator-d1pro/": [
 "910fda8cad5a2a68",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-sensecap-indicator-d1s/": [
 "5a2ff1a3cb916d35",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-papermono/": [
 "031b166c3b2ecda1",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-papermono-lite/": [
 "ef8e9a8ad7ccb6bd",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-4b/": [
 "0a7a338c2aff6e1e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-4c/": [
 "58d5a34290c0afe9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-4/": [
 "1adfa323bbd2a789",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-4b/": [
 "9cfcee398113f4a8",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-papercolor/": [
 "bbcff7f2b2be6b15",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-panel-s3/": [
 "8e4e447cf96a0b66",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-p4/": [
 "295991c8141dfcf6",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-rlcd-4-2/": [
 "e67866387a58894f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-4-3-basic/": [
 "4e2b6bf1cebc96e5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-4-3/": [
 "aa01c74c76e8776f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-4-3/": [
 "73e1152a480f8717",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-4-3/": [
 "538c761ddf91d956",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-4-3b/": [
 "64ac27ff18f86eb9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-4-3c/": [
 "5226444618632dfc",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s31-touch-lcd-4-3c/": [
 "6327abeb6ed8e682",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-paper/": [
 "66358ac97457512e",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-paper-comm-edition/": [
 "04aa5e3be821aa1c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-paper-v1-1/": [
 "52fdeb1e1f214772",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-papers3/": [
 "20a107541e9c6c9f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t5-e-paper-s3-pro/": [
 "33d2979dd3911ae7",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t5-e-paper-s3-pro-lite/": [
 "1f3230046de462aa",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t5-e-paper/": [
 "e8cd91286e60feda",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t5-e-paper-basic/": [
 "c1a2c19d56bf7164",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-5-0-basic/": [
 "1d725f96c3576c92",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-5-0/": [
 "c0e37e41d0fb0001",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-p4-5-0/": [
 "72212af5ce881207",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-5/": [
 "8df7d6ebb4e3ee51",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-5/": [
 "e6d339760abba776",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-tab5/": [
 "d650a4487af346b9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-7-0-basic/": [
 "e814b9da3c7dd920",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-advance-7-0/": [
 "48e2f7994f502f05",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-p4-7-0/": [
 "3ba92c9f6c1a7f7a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-module-dev-kit-b/": [
 "cfe993bba5e9448d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-7/": [
 "187c0da218326d15",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-7b/": [
 "2d8213589d2f821f",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-lcd-7b/": [
-"df21e640993fd1bc",
-"2026-11-24"
+"e68133c80b564d7c",
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-7/": [
 "075727de4d13ee6d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-s3-touch-lcd-7c-box/": [
 "6cef319aa2e0b57d",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/makerfabs-matouch-esp32-s3-parallel-tft-with-touch-7/": [
 "0551bf712bd07d9b",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-reterminal-e1002/": [
 "2834d30dfcf2cac9",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-reterminal-e1001/": [
 "2e7056ff11af1e2a",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-8/": [
 "2224663354cebc62",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-p4-9-0/": [
 "994104d70cf7f0a5",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/elecrow-crowpanel-p4-10-1/": [
-"13a48bf7f0389585",
-"2026-11-24"
+"185090218277cc99",
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-module-dev-kit-c/": [
 "2992ae687c66596c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/waveshare-esp32-p4-wifi6-touch-lcd-10-1/": [
 "3a7baeff211d4790",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-reterminal-e1003/": [
 "31187c7fb0ceee57",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/seeed-reterminal-e1004/": [
 "4ba40c610df37c7c",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/m5stack-dinmeter-v1-1/": [
 "cc3ecad2a500dffd",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t-display-s3-amoled-ds/": [
 "95a9794408478559",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t3-s3-e-paper/": [
 "bc42ae1203e83638",
-"2026-11-24"
+"2026-12-04"
 ],
 "board/lilygo-t4/": [
 "11531fcb4d56cadf",
-"2026-11-24"
+"2026-12-04"
 ],
 "vendor/guition/": [
-"bc46615d93c21d89",
-"2026-11-24"
+"f0d2976c25c442c6",
+"2026-12-04"
 ],
 "vendor/waveshare/": [
-"3879821fec08a892",
-"2026-11-24"
+"0c263a48d83679b5",
+"2026-12-04"
 ],
 "vendor/m5stack/": [
-"baffff5283709c8c",
-"2026-11-24"
+"bf5bc16f4074f582",
+"2026-12-04"
 ],
 "vendor/lilygo/": [
 "4e3a2a11c349e6dd",
-"2026-11-24"
+"2026-12-04"
 ],
 "vendor/elecrow/": [
-"ea824bc906bacb4c",
-"2026-11-24"
+"f6b9d559aaa75a40",
+"2026-12-04"
 ],
 "vendor/makerfabs/": [
 "66e1d69dfdccf4cd",
-"2026-11-24"
+"2026-12-04"
 ],
 "vendor/seeed-studio/": [
 "7cf91f9add167343",
-"2026-11-24"
+"2026-12-04"
 ],
 "vendor/dfrobot/": [
 "59b42576a823d55e",
-"2026-11-24"
+"2026-12-04"
 ]
 }
