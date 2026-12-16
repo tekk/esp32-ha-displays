@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-04T12:33:51+01:00",
+ "generated": "2026-12-16T02:02:26+00:00",
  "counts": {
-  "Guition": 90,
+  "Guition": 93,
   "LilyGO": 28,
   "M5Stack": 39,
-  "Waveshare": 78,
-  "Elecrow": 19,
+  "Waveshare": 79,
+  "Elecrow": 23,
   "Makerfabs": 10,
   "DFRobot": 1,
   "Seeed Studio": 8
  },
- "models": 273,
- "archives": 54,
- "archive_bytes": 8724606466,
- "hosted_blobs": 9174,
+ "models": 281,
+ "archives": 55,
+ "archive_bytes": 8790782201,
+ "hosted_blobs": 9030,
  "field_labels": {
   "vendor": "Vendor",
   "category": "Category",
@@ -256,6 +256,9 @@
   "hmi-display-jc8012p4a1c-i-w-y": [
    "JC8012P4A1C_I_W_Y",
    "JC8012P4A1C_I_W_Y1"
+  ],
+  "hmi-display-jc8048f543c-i-w-y": [
+   "JC8048F543C_I_W_Y"
   ],
   "hmi-display-jc8048f550c-i-w-y": [
    "JC8048F550C_I_W_Y"

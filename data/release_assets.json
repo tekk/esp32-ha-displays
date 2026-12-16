@@ -140,9 +140,9 @@
   },
   {
    "asset": "hmi-display-jc1060f570c-i-w-y.zip",
-   "src": "../guition-cache/pan/HMI display/JC1060F570C_I_W_Y.zip",
-   "size": 146843702,
-   "sha256": "1f00ddfd32a34d30940cbdacf322cb51c1b53b27504754b477f7dfe8b0f73617",
+   "src": "../../_temp/cache/pan/HMI display/JC1060F570C_I_W_Y.zip",
+   "size": 148572272,
+   "sha256": "354f92a9723ca7d13a797536a73060c62e77cb8c58e8704b0212115380eb78fd",
    "original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC1060F570C_I_W_Y.zip",
    "kind": "guition-server"
   },
@@ -283,10 +283,18 @@
    "kind": "guition-server"
   },
   {
+   "asset": "hmi-display-jc8048f543c-i-w-y.zip",
+   "src": "../../_temp/cache/pan/HMI display/JC8048F543C_I_W_Y.zip",
+   "size": 64447153,
+   "sha256": "431a1c74f3731b06a971b8626edecc2e5d159eac8c9370f212a1fdee12d3a5c3",
+   "original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F543C_I_W_Y.zip",
+   "kind": "guition-server"
+  },
+  {
    "asset": "hmi-display-jc8048f550c-i-w-y.zip",
-   "src": "../guition-cache/pan/HMI display/JC8048F550C_I_W_Y.zip",
-   "size": 91723599,
-   "sha256": "7ccf39fc65a904733b19fca5afd1082c23429d6e22ce6d11187f52c00662276e",
+   "src": "../../_temp/cache/pan/HMI display/JC8048F550C_I_W_Y.zip",
+   "size": 91723611,
+   "sha256": "e317e8e0f7af5a64c3a229b4c09fab4f787b61d625788d3ba901b1fb8b848a23",
    "original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F550C_I_W_Y.zip",
    "kind": "guition-server"
   },
@@ -497,6 +505,30 @@
    "size": 26817591,
    "sha256": "87a64d37e7cda92c71382d38814e3c1204738524b3934453e240b7d5163fcb6f",
    "original": "https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display",
+   "kind": "repo-snapshot"
+  },
+  {
+   "asset": "github-thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip",
+   "src": "../../_temp/cache/extra/github/thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip",
+   "size": 78512132,
+   "sha256": "8a380463d81e445f57639144a66ff8474ca1389046c2842ed5194e9fc51ada1c",
+   "original": "https://github.com/thelastoutpostworkshop/JC4827W543_AnimatedGIF",
+   "kind": "repo-snapshot"
+  },
+  {
+   "asset": "github-Silexperience210__bitcoin-block-clock.zip",
+   "src": "../../_temp/cache/extra/github/Silexperience210__bitcoin-block-clock.zip",
+   "size": 27111983,
+   "sha256": "9b9b75658c061a02dba53d6ccdb3cd3e63b186f67cf9db9af0e0720ba2eff61d",
+   "original": "https://github.com/Silexperience210/bitcoin-block-clock",
+   "kind": "repo-snapshot"
+  },
+  {
+   "asset": "github-UNICORN-2887__SmartArk-Pro.zip",
+   "src": "../../_temp/cache/extra/github/UNICORN-2887__SmartArk-Pro.zip",
+   "size": 527062176,
+   "sha256": "17bf47bff0be2801d9fd32c4b6ba04b63ac82c5b11a357a04693ce3e5cf4038c",
+   "original": "https://github.com/UNICORN-2887/SmartArk-Pro",
    "kind": "repo-snapshot"
   }
  ]

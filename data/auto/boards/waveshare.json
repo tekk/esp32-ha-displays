@@ -10202,6 +10202,210 @@
     "added": "2026-11-24",
     "vendor_key": "waveshare"
    }
+  },
+  {
+   "id": "waveshare-esp32-s3-rlcd-4-2b",
+   "model": "ESP32-S3-RLCD-4.2B",
+   "title": "ESP32-S3 4.2inch RLCD Development Board, 300 × 400 Resolution, E-Paper-Like & Backlight-Free Display with Faster Refresh Rate, 16MB Flash + 8MB PSRAM, Supports ",
+   "series": "",
+   "sources": [
+    "https://www.waveshare.com/esp32-s3-rlcd-4.2b.htm"
+   ],
+   "description": "ESP32-S3 4.2inch RLCD Development Board, 300 × 400 Resolution, E-Paper-Like & Backlight-Free Display with Faster Refresh Rate, 16MB Flash + 8MB PSRAM, Supports AI Voice Interaction and Batt-Backed RTC | ESP32-S3-RLCD-4.2B",
+   "params": {
+    "panel": "RLCD",
+    "size": "4.2\"",
+    "resolution": "300x400",
+    "driver_ic": "ST7305",
+    "touch_ic": "CST836U",
+    "display": "RLCD",
+    "flash": "16MB",
+    "psram": "8MB",
+    "wifi": "2.4GHz Wi-Fi",
+    "bt": "Bluetooth 5 (LE)",
+    "can": "For entering download mode, and can also be reused as a general-purpose button",
+    "rtc": "PCF85063 – RTC chip with timekeeping function",
+    "speaker": "MX1.25 2PIN speaker header",
+    "battery": "18650 Lithium Batt holder",
+    "mic": "Dual-microphone array design",
+    "mcu": "ESP32-S3-WROOM-1-N16R8",
+    "mcu_family": "ESP32-S3",
+    "touch": "Capacitive"
+   },
+   "spec_rows": [
+    [
+     "Display panel",
+     "RLCD"
+    ],
+    [
+     "Display size",
+     "4.2inch"
+    ],
+    [
+     "Resolution",
+     "300 × 400"
+    ],
+    [
+     "Display mode",
+     "Reflective"
+    ],
+    [
+     "Display color",
+     "black, white"
+    ],
+    [
+     "Interface",
+     "SPI"
+    ],
+    [
+     "Driver IC",
+     "ST7305"
+    ],
+    [
+     "Touch type (touch version only)",
+     "Capacitive"
+    ],
+    [
+     "Touch IC (touch version only)",
+     "CST836U"
+    ],
+    [
+     "Feature",
+     "Adopts high-performance Xtensa 32-bit LX7 dual-core processor, up to 240MHz main frequency"
+    ],
+    [
+     "Feature",
+     "Supports 2.4GHz Wi-Fi and Bluetooth 5 (LE), with onboard antenna"
+    ],
+    [
+     "Feature",
+     "Built-in 512KB Static RAM, 384KB ROM, with integrated 16MB Flash and 8MB PSRAM"
+    ],
+    [
+     "Feature",
+     "Onboard 4.2inch RLCD, 300 × 400 resolution, features reflective imaging and no backlight required"
+    ],
+    [
+     "Feature",
+     "For the touch version, adopts a CST836U capacitive touch chip, which communicates via I2C and supports tap, swipe, and other UI interactions"
+    ],
+    [
+     "Feature",
+     "Equipped with a screen protective cover"
+    ],
+    [
+     "Feature",
+     "Equipped with a dual-microphone array, enabling audio algorithms such as noise reduction and echo cancellation, suitable for accurate voice recognition and near-field / far-field voice wake-up applications"
+    ],
+    [
+     "Feature",
+     "Onboard PCF85063 RTC chip and SHTC3 temperature & humidity sensor for accurate RTC management and environmental monitoring"
+    ],
+    [
+     "Feature",
+     "Onboard 18650 Lithium Batt holder and RTC backup Batt header (requires a rechargeable RTC Batt). Supports dual modes of main Batt power supply and independent RTC power supply"
+    ],
+    [
+     "Feature",
+     "Onboard TF card slot for external storage of images or files"
+    ],
+    [
+     "Feature",
+     "Onboard programmable KEY and BOOT side buttons for customized function development"
+    ],
+    [
+     "Feature",
+     "Reserved 2 × 8PIN 2.54mm pitch female header for convenient external expansion"
+    ],
+    [
+     "On board",
+     "ESP32-S3-WROOM-1-N16R8"
+    ],
+    [
+     "On board",
+     "ESP32-S3-WROOM-1-N16R8 – Wi-Fi and Bluetooth SoC, 240MHz operating frequency, co-packaged with 16MB Flash and 8MB PSRAM"
+    ],
+    [
+     "On board",
+     "ES7210"
+    ],
+    [
+     "On board",
+     "ES7210 – ADC chip for echo cancellation circuit"
+    ],
+    [
+     "On board",
+     "ES8311"
+    ],
+    [
+     "On board",
+     "ES8311 – Low-power audio codec chip"
+    ],
+    [
+     "On board",
+     "BOOT button"
+    ],
+    [
+     "On board",
+     "For entering download mode, and can also be reused as a general-purpose button"
+    ],
+    [
+     "On board",
+     "PWR button"
+    ],
+    [
+     "On board",
+     "When powered via Type-C or a Batt, long press 2s to power off, short press 1s to power on"
+    ],
+    [
+     "On board",
+     "KEY button"
+    ],
+    [
+     "On board",
+     "Customizable for other functions"
+    ],
+    [
+     "On board",
+     "SHTC3 temperature and humidity sensor"
+    ],
+    [
+     "On board",
+     "Provides ambient temperature and humidity measurement, enabling environmental monitoring function"
+    ],
+    [
+     "On board",
+     "PCF85063"
+    ],
+    [
+     "On board",
+     "PCF85063 – RTC chip with timekeeping function"
+    ],
+    [
+     "On board",
+     "MX1.25 2PIN speaker header"
+    ],
+    [
+     "On board",
+     "Audio output signal, for connecting external speaker"
+    ],
+    [
+     "On board",
+     "RTC independent power supply header"
+    ]
+   ],
+   "images": [
+    "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-rlcd-4.2b-1.jpg"
+   ],
+   "files": [],
+   "links": [],
+   "notes": [
+    "Auto-added by the monthly scraper on 2026-12-16 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
+   ],
+   "auto": {
+    "added": "2026-12-16",
+    "vendor_key": "waveshare"
+   }
   }
  ]
 }

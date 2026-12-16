@@ -457,17 +457,17 @@
   "name": "JC1060F570C_I_W_Y.zip",
   "dir": "HMI display",
   "path": "HMI display/JC1060F570C_I_W_Y.zip",
-  "size": 146843702,
+  "size": 148572272,
   "url": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC1060F570C_I_W_Y.zip",
-  "created_at": "2026-11-04T09:29:53.731042",
+  "created_at": "2026-12-03T03:05:13.624600",
   "mime": "application/x-zip-compressed",
   "cached": true,
   "type": "archive",
   "stats": {
-   "files": 900,
-   "bytes": 248751781,
-   "hosted_files": 644,
-   "hosted_bytes": 17805680
+   "files": 901,
+   "bytes": 250578630,
+   "hosted_files": 640,
+   "hosted_bytes": 19628142
   },
   "manifest": "data/manifests/hmi-display-jc1060f570c-i-w-y.json"
  },
@@ -808,21 +808,40 @@
   "manifest": "data/manifests/hmi-display-jc8012p4a1c-i-w-y.json"
  },
  {
+  "slug": "hmi-display-jc8048f543c-i-w-y",
+  "name": "JC8048F543C_I_W_Y.zip",
+  "dir": "HMI display",
+  "path": "HMI display/JC8048F543C_I_W_Y.zip",
+  "size": 64447153,
+  "url": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F543C_I_W_Y.zip",
+  "created_at": "2026-12-03T03:03:34.586102",
+  "mime": "application/x-zip-compressed",
+  "cached": true,
+  "type": "archive",
+  "stats": {
+   "files": 31,
+   "bytes": 138356411,
+   "hosted_files": 19,
+   "hosted_bytes": 8222619
+  },
+  "manifest": "data/manifests/hmi-display-jc8048f543c-i-w-y.json"
+ },
+ {
   "slug": "hmi-display-jc8048f550c-i-w-y",
   "name": "JC8048F550C_I_W_Y.zip",
   "dir": "HMI display",
   "path": "HMI display/JC8048F550C_I_W_Y.zip",
-  "size": 91723599,
+  "size": 91723611,
   "url": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F550C_I_W_Y.zip",
-  "created_at": "2026-11-13T07:49:39.802535",
+  "created_at": "2026-12-03T03:04:19.023535",
   "mime": "application/x-zip-compressed",
   "cached": true,
   "type": "archive",
   "stats": {
    "files": 869,
-   "bytes": 192868270,
-   "hosted_files": 785,
-   "hosted_bytes": 23422481
+   "bytes": 192868293,
+   "hosted_files": 632,
+   "hosted_bytes": 17903692
   },
   "manifest": "data/manifests/hmi-display-jc8048f550c-i-w-y.json"
  },

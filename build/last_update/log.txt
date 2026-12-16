@@ -1,71 +1,714 @@
-14:24:35 update start (live), cache /tmp/ci-cache, delete-after True
-14:24:35 disk free: 16.5 GB
-14:24:35 == pan
-14:24:39 pan: 60 files listed (8.74 GB), previously 59
-14:24:55 pan: 1 new/changed files to process
-14:24:55   download Parallel port display module/4.3inch_8080_Module_SSD1963.zip (3.2 MB)
-14:24:55 $ /usr/bin/python3 build/process_archives.py --only Parallel port display module/4.3inch_8080_Module_SSD1963.zip
-    reading Parallel port display module/4.3inch_8080_Module_SSD1963.zip
-    selected blobs 7 bytes 457491266 skipped (budget) 0
-      4.3inch_8080_Module_SSD1963.zip: 71 files, hosted 7 (3.8 MB)
-    docs text entries 4941
-14:24:56 $ /usr/bin/python3 build/build_site.py
-    models 104 {'Guition': 97, 'Waveshare': 7}
-    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
-14:24:56 $ /usr/bin/python3 build/offline.py
-    offline: 162 files – local 102 (200 MB), release assets 60 (16.12 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+01:53:50 update start (live), cache /home/runner/work/_temp/cache, delete-after True
+01:53:50 disk free: 111.4 GB
+01:53:50 == pan
+01:53:53 pan: 61 files listed (8.81 GB), previously 60
+01:54:09 pan: 3 new/changed files to process
+01:54:09   download HMI display/JC1060F570C_I_W_Y.zip (148.6 MB)
+01:54:14 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/process_archives.py --only HMI display/JC1060F570C_I_W_Y.zip
+    reading HMI display/JC1060F570C_I_W_Y.zip
+    selected blobs 600 bytes 449651213 skipped (budget) 173
+      JC1060F570C_I_W_Y.zip: 901 files, hosted 640 (19.6 MB)
+    docs text entries 4942
+01:54:15 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 273 {'Guition': 90, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 78, 'Elecrow': 19, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+01:54:16 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 272/273 boards, 2413 features; flash 241, wifi 236, bt 205, psram 185, sd 155, touch-cap 148, speaker 131, battery 123, gpio 92, mic 86, rtc 72, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, grove 19, knob 18, disp-epd 14, rgbled 12, sensor 12, rs485 12, can 8, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+01:54:16 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 191 files – local 131 (215 MB), release assets 60 (16.12 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
     repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
-14:24:57   deleted local copy pan/Parallel port display module/4.3inch_8080_Module_SSD1963.zip
-14:24:57 == guition
-14:24:57 guition: table 59 rows (was 59), sitemap 180 product pages (known 182)
-14:24:57 $ /usr/bin/python3 build/scrape_guition.py
+01:54:16 $ bash build/upload_release.sh
+    up    hmi-display-jc1060f570c-i-w-y.zip (141 MiB)
+01:54:24   deleted local copy pan/HMI display/JC1060F570C_I_W_Y.zip
+01:54:24   download HMI display/JC8048F543C_I_W_Y.zip (64.4 MB)
+01:54:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/process_archives.py --only HMI display/JC8048F543C_I_W_Y.zip
+    reading HMI display/JC8048F543C_I_W_Y.zip
+    selected blobs 19 bytes 457991109 skipped (budget) 0
+      JC8048F543C_I_W_Y.zip: 31 files, hosted 19 (8.2 MB)
+    docs text entries 4949
+01:54:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 274 {'Guition': 91, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 78, 'Elecrow': 19, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+01:54:27 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 272/274 boards, 2413 features; flash 241, wifi 236, bt 205, psram 185, sd 155, touch-cap 148, speaker 131, battery 123, gpio 92, mic 86, rtc 72, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, grove 19, knob 18, disp-epd 14, rgbled 12, sensor 12, rs485 12, can 8, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+01:54:27 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 192 files – local 131 (215 MB), release assets 61 (16.18 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+01:54:28 $ bash build/upload_release.sh
+    up    hmi-display-jc8048f543c-i-w-y.zip (61 MiB)
+01:54:32   deleted local copy pan/HMI display/JC8048F543C_I_W_Y.zip
+01:54:32   download HMI display/JC8048F550C_I_W_Y.zip (91.7 MB)
+01:54:34 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/process_archives.py --only HMI display/JC8048F550C_I_W_Y.zip
+    reading HMI display/JC8048F550C_I_W_Y.zip
+    selected blobs 600 bytes 448015541 skipped (budget) 153
+      JC8048F550C_I_W_Y.zip: 869 files, hosted 632 (17.9 MB)
+    docs text entries 4949
+01:54:34 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 274 {'Guition': 91, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 78, 'Elecrow': 19, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+01:54:35 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 272/274 boards, 2413 features; flash 241, wifi 236, bt 205, psram 185, sd 155, touch-cap 148, speaker 131, battery 123, gpio 92, mic 86, rtc 72, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, grove 19, knob 18, disp-epd 14, rgbled 12, sensor 12, rs485 12, can 8, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+01:54:35 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 192 files – local 131 (215 MB), release assets 61 (16.18 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+01:54:36 $ bash build/upload_release.sh
+    up    hmi-display-jc8048f550c-i-w-y.zip (87 MiB)
+01:54:41   deleted local copy pan/HMI display/JC8048F550C_I_W_Y.zip
+01:54:41 == guition
+01:54:47 guition: table 59 rows (was 59), sitemap 183 product pages (known 182)
+01:54:47   new product page: https://www.guition.com/esp32s31-display-module-/esp32-s31-4-3-inch-display
+01:54:47   new product page: https://www.guition.com/esp32s31-display-module-/esp32-s31-4-3-inch-display-module
+01:54:47   new product page: https://www.guition.com/esp32s31-display-module-/esp32-s31-5-inch-display
+01:54:47 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/scrape_guition.py
     en 59 table rows
     sk 59 table rows
-    182 product pages
-    products 182 with model 178
-14:25:40 skip waveshare
-14:25:40 skip github
-14:25:40 == rebuild
-14:25:40 $ /usr/bin/python3 build/build_site.py
-    models 104 {'Guition': 97, 'Waveshare': 7}
-    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
-14:25:41 $ /usr/bin/python3 build/offline.py
-    offline: 162 files – local 102 (200 MB), release assets 60 (16.12 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    185 product pages
+    products 185 with model 180
+01:57:59   3 new product images
+01:57:59 == waveshare
+01:58:06 waveshare: 71 ESP32-P4/S3/C6 shop products found (59 with a display), 2 display products not in the catalog
+01:58:07 waveshare: 9 referenced files checked, 0 new/changed
+01:58:07 == vendors
+01:58:19   Waveshare: 88 listed, 2 display-like candidates not in the catalog
+01:58:20   M5Stack: 106 listed, 12 display-like candidates not in the catalog
+01:58:21   LilyGO: 220 listed, 35 display-like candidates not in the catalog
+01:58:21   Elecrow: 65 listed, 4 display-like candidates not in the catalog
+01:58:22   Makerfabs: 28 listed, 5 display-like candidates not in the catalog
+01:58:23   Seeed Studio: 4 listed, 4 display-like candidates not in the catalog
+01:58:24   skip https://www.waveshare.com/esp32-s3-lcd-driver-board.htm: no built-in display with a stated size / resolution
+01:58:25   add [Waveshare] ESP32-S3-RLCD-4.2B – https://www.waveshare.com/esp32-s3-rlcd-4.2b.htm
+01:58:26   skip https://docs.m5stack.com/en/core/AtomS3R-AI_Chatbot: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:26   skip https://docs.m5stack.com/en/core/AtomS3R-CAM: no built-in display with a stated size / resolution
+01:58:26   skip https://docs.m5stack.com/en/core/AtomS3R-CAM_AI_Chatbot: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:26   skip https://docs.m5stack.com/en/core/AtomS3R-Ext: no built-in display with a stated size / resolution
+01:58:27   skip https://docs.m5stack.com/en/core/AtomS3R-M12: no built-in display with a stated size / resolution
+01:58:27   skip https://docs.m5stack.com/en/core/AtomS3R-M12_Volcengine_Kit: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:27   skip https://docs.m5stack.com/en/core/Cardputer_Mesh_Kit: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:28   skip https://docs.m5stack.com/en/core/CoreMP135: no ESP32 SoC named on the page
+01:58:30   skip https://docs.m5stack.com/en/core/PaperDIY_Assembly_Kit: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:30   skip https://docs.m5stack.com/en/core/PaperDIY_Complete_Kit: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:30   skip https://docs.m5stack.com/en/core/StickV: no ESP32 SoC named on the page
+01:58:31   skip https://lilygo.cc/products/mini-e-paper-core: no ESP32 SoC named on the page
+01:58:31   skip https://lilygo.cc/products/t-0-99-inch-lcd: no ESP32 SoC named on the page
+01:58:31   skip https://lilygo.cc/products/t-deck-accessories: no ESP32 SoC named on the page
+01:58:32   skip https://lilygo.cc/products/t-deck-meshtastic: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:32   skip https://lilygo.cc/products/t-deck-plus-1: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:32   skip https://lilygo.cc/products/t-deck-plus-ca: no built-in display with a stated size / resolution
+01:58:33   skip https://lilygo.cc/products/t-deck-plus-meshtastic: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:33   skip https://lilygo.cc/products/t-deck-pro-meshtastic: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:33   skip https://lilygo.cc/products/t-display-amoled-lite: no built-in display with a stated size / resolution
+01:58:34   skip https://lilygo.cc/products/t-display-bar: no built-in display with a stated size / resolution
+01:58:34   skip https://lilygo.cc/products/t-display-case: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:34   skip https://lilygo.cc/products/t-display-cm0: no ESP32 SoC named on the page
+01:58:35   skip https://lilygo.cc/products/t-display-k230: no ESP32 SoC named on the page
+01:58:35   skip https://lilygo.cc/products/t-display-k230-kit: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:35   skip https://lilygo.cc/products/t-display-keyboard: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:35   skip https://lilygo.cc/products/t-display-p4-keyboard: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:36   skip https://lilygo.cc/products/t-display-s3-amoled-plus: no built-in display with a stated size / resolution
+01:58:36   skip https://lilygo.cc/products/t-display-s3-pro-external: no built-in display with a stated size / resolution
+01:58:36   skip https://lilygo.cc/products/t-display-s3-pro-lr1121: no built-in display with a stated size / resolution
+01:58:37   skip https://lilygo.cc/products/t-display-s3-shell: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:37   skip https://lilygo.cc/products/t-display-sf32: no ESP32 SoC named on the page
+01:58:37   skip https://lilygo.cc/products/t-display-tf-shied: no ESP32 SoC named on the page
+01:58:38   skip https://lilygo.cc/products/t-dongle-c5: no built-in display with a stated size / resolution
+01:58:38   skip https://lilygo.cc/products/t-dongle-esp32-s2-1-14-inch-lcd-board: no built-in display with a stated size / resolution
+01:58:38   skip https://lilygo.cc/products/t-encoder-esp32: no built-in display with a stated size / resolution
+01:58:38   skip https://lilygo.cc/products/t-encoder-shield-v1-0: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:39   skip https://lilygo.cc/products/t-hmi: no ESP32 SoC named on the page
+01:58:39   skip https://lilygo.cc/products/t-mini-e-paper-s3-meshtastic: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:39   skip https://lilygo.cc/products/t-mini-epaper-s3: no built-in display with a stated size / resolution
+01:58:40   skip https://lilygo.cc/products/t-qt-c6: no built-in display with a stated size / resolution
+01:58:40   skip https://lilygo.cc/products/t-touch-bar: no built-in display with a stated size / resolution
+01:58:40   skip https://lilygo.cc/products/t5-2-13inch-e-paper: no ESP32 SoC named on the page
+01:58:41   skip https://lilygo.cc/products/t5-4-7-inch-e-paper-1: no ESP32 SoC named on the page
+01:58:41   skip https://lilygo.cc/products/t5-e-paper-s3-pro-meshtastic: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:41   skip https://lilygo.cc/products/t5s-2-7inch-e-paper: no ESP32 SoC named on the page
+01:58:42   add [Elecrow] 1.46" ESP32 Rotary Display – 360×360 IPS Touchscreen with Knob Control – https://www.elecrow.com/crowpanel-1-46inch-hmi-esp32-rotary-display-360-360-ips-round-touch-knob-screen.html
+01:58:42   add [Elecrow] CrowPanel 2.13" E-Paper HMI Display – 122×250 Resolution with ESP32-S3 – https://www.elecrow.com/crowpanel-esp32-2-13-e-paper-hmi-display-with-122-250-resolution-black-white-color-driven-by-spi-interface.html
+01:58:42   add [Elecrow] CrowPanel 4.2" ESP32 E-Paper HMI Display 400×300, SPI Interface – https://www.elecrow.com/crowpanel-esp32-4-2-e-paper-hmi-display-with-400-300-resolution-black-white-color-driven-by-spi-interface.html
+01:58:43   add [Elecrow] CrowPanel 5.79" E-Paper HMI Display – 272×792 Resolution with ESP32-S3 – https://www.elecrow.com/crowpanel-esp32-5-79-e-paper-hmi-display-with-272-792-resolution-black-white-color-driven-by-spi-interface.html
+01:58:43   skip https://www.makerfabs.com/diy-thermal-camera-esp32s3-display-with-mlx90640.html: no built-in display with a stated size / resolution
+01:58:43   skip https://www.makerfabs.com/esp32-s3-4-inch-display-demo-kit.html: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:43   skip https://www.makerfabs.com/esp32-uwb-pro-with-display.html: no built-in display with a stated size / resolution
+01:58:43   skip https://www.makerfabs.com/lora-radio-expansion-for-esp32-display.html: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:44   skip https://www.makerfabs.com/matouch-1-9-inch-tft-breakout.html: kit / bundle / accessory variant of a board (not a separate display board)
+01:58:44   skip https://wiki.seeedstudio.com/getting_started_with_reterminal_e1001: no ESP32 SoC named on the page
+01:58:44   skip https://wiki.seeedstudio.com/getting_started_with_reterminal_e1002: no ESP32 SoC named on the page
+01:58:44   skip https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003: no ESP32 SoC named on the page
+01:58:44   skip https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004: no ESP32 SoC named on the page
+01:58:44 vendors: 5 board(s) auto-added, 57 candidate(s) skipped (1 new since the last run, 0 no photo / excluded)
+01:59:16 == github
+01:59:16 $ gh api -H Accept: application/vnd.github+json search/repositories?q=guition+fork:false&sort=updated&per_page=50
+01:59:20 $ gh api -H Accept: application/vnd.github+json search/repositories?q=guition%20esp32+fork:false&sort=updated&per_page=50
+01:59:23 $ gh api -H Accept: application/vnd.github+json search/repositories?q=guition%20display+fork:false&sort=updated&per_page=50
+01:59:28 $ gh api -H Accept: application/vnd.github+json search/repositories?q=jczn+fork:false&sort=updated&per_page=50
+01:59:31 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC4880P443+fork:false&sort=updated&per_page=50
+01:59:35 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC8012P4A1+fork:false&sort=updated&per_page=50
+01:59:39 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC1060P470+fork:false&sort=updated&per_page=50
+01:59:43 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC3248W535+fork:false&sort=updated&per_page=50
+01:59:47 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC3636W518+fork:false&sort=updated&per_page=50
+01:59:51 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC4827W543+fork:false&sort=updated&per_page=50
+01:59:55 $ gh api -H Accept: application/vnd.github+json search/repositories?q=JC2432W328+fork:false&sort=updated&per_page=50
+01:59:59 $ gh api -H Accept: application/vnd.github+json search/repositories?q=ESP32-8048S043+fork:false&sort=updated&per_page=50
+02:00:03 $ gh api -H Accept: application/vnd.github+json search/repositories?q=ESP32-2432S028+fork:false&sort=updated&per_page=50
+02:00:07 $ gh api -H Accept: application/vnd.github+json search/repositories?q=ESP32-3248S035+fork:false&sort=updated&per_page=50
+02:00:12   new repo: https://github.com/Eiswolf-BG/eiswolfs-flightradar-CYD license None stars 70 boards ^(ESP32\-2432S028)
+02:00:12   new repo: https://github.com/NetworkDir/SimpleVescDisplay license None stars 62 boards ^(ESP32\-2432S028|ESP32\-3248S035)
+02:00:12   new repo: https://github.com/calint/platformio-bam license None stars 30 boards ^(ESP32\-2432S028|JC4827W543)
+02:00:12   new repo: https://github.com/clumsyCoder00/Sunton-ESP32-8048S043 license GPL-2.0 stars 16 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/thelastoutpostworkshop/JC4827W543_avi_player license None stars 15 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/wegi1/ESP32-3248S035-3-5INCH-LCD license None stars 15 boards ^(ESP32\-3248S035)
+02:00:12   new repo: https://github.com/pay191/DIY_Malls-JC2432W328C_Tests license None stars 14 boards ^(JC2432W328)
+02:00:12   new repo: https://github.com/thelastoutpostworkshop/JC4827W543_WifiAnalyzer license MIT stars 14 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/pixelwave/Sunton-ESP32-8048S043 license None stars 13 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/thelastoutpostworkshop/JC4827W543_radio_lvgl license MIT stars 11 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/thelastoutpostworkshop/JC4827W543_AnimatedGIF license MIT stars 10 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/fusiblemcu/ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C license MIT stars 9 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/zingo/Sunton_ESP32-8048S043 license Unlicense stars 9 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/brokosz/PlaneRadar license None stars 8 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/buccaneer-jak/JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection license Unlicense stars 8 boards ^(JC4880P443)
+02:00:12   new repo: https://github.com/JmanNZ/yoRadio-S31-5inch license GPL-3.0 stars 7 boards ^(JC8048F550)
+02:00:12   new repo: https://github.com/Silexperience210/bitcoin-block-clock license Apache-2.0 stars 7 boards ^(JC3248W535)
+02:00:12   new repo: https://github.com/Ehuntabi/p4 license None stars 6 boards ^(JC1060P470)
+02:00:12   new repo: https://github.com/leeyj/guition-jc3636k718-knob-firmware license None stars 6 boards ^(JC3636K718)
+02:00:12   new repo: https://github.com/sagdusmir/G32-Grill-Display-480x320-BTpref license GPL-3.0 stars 6 boards ^(JC3248W535)
+02:00:12   new repo: https://github.com/SovGVD/esp32-pipboy license CC0-1.0 stars 5 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/commanderk33n/esp_JC4880P443C_helloworld license None stars 5 boards ^(JC4880P443)
+02:00:12   new repo: https://github.com/kariemoorman/cyd-wifi-sniffer license AGPL-3.0 stars 5 boards ^(ESP32\-3248S035)
+02:00:12   new repo: https://github.com/phellarv/lvgl-1.8-360x360 license None stars 5 boards ^(JC3636W518)
+02:00:12   new repo: https://github.com/wegi1/ESP32-8048S043-4INCH-LCD license None stars 5 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/Carlo47/CYD_InternetRadio_CT license Unlicense stars 4 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/hkrob/ESP32-3248S035-screen2 license None stars 4 boards ^(ESP32\-3248S035)
+02:00:12   new repo: https://github.com/limpens/esp32-8048S043-lvgl9 license None stars 4 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/magdalar/RedSmartKnob license MIT stars 4 boards ^(JC3636K518)
+02:00:12   new repo: https://github.com/tyeth/Guition_JC1060P470C_I_W_LvGL_Arduino_Touch_Demo_ESP32P4 license None stars 4 boards ^(JC1060P470)
+02:00:12   new repo: https://github.com/wegi1/ESP32P4-JC4880P443C-I-W license None stars 4 boards ^(JC4880P443)
+02:00:12   new repo: https://github.com/UmmonPwr/iRDash_Client_v3 license None stars 3 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/firsttris/esphome-house-panel license MIT stars 3 boards ^(JC1060P470)
+02:00:12   new repo: https://github.com/loonek/TuneFrame license GPL-3.0 stars 3 boards ^(JC4827W543)
+02:00:12   new repo: https://github.com/Albert-Benavent-Cabrera/Robot-Core-Display license GPL-3.0 stars 2 boards ^(ESP32\-8048S043)
+02:00:12   new repo: https://github.com/DaradiciLevente/jc3248w535c-esphome-termostat license MIT stars 2 boards ^(JC3248W535)
+02:00:12   new repo: https://github.com/M0NXD/CheapClock license AGPL-3.0 stars 2 boards ^(JC2432W328)
+02:00:12   new repo: https://github.com/OperatorB/ESP32-3248S035-LVGL-v8 license GPL-3.0 stars 2 boards ^(ESP32\-3248S035)
+02:00:12   new repo: https://github.com/UNICORN-2887/SmartArk-Pro license MIT stars 2 boards ^(JC4880P443)
+02:00:12   new repo: https://github.com/hniman135/esp32-3248s035r-weather-station license MIT stars 2 boards ^(ESP32\-3248S035)
+02:00:12 github: 474 search hits, 40 new linked repos, 363 low-signal repos remembered as ignored
+02:00:12 $ gh api -H Accept: application/vnd.github+json repos/CelliesProjects/JC8012P4A1-LVGL
+02:00:12 $ gh api -H Accept: application/vnd.github+json repos/CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo
+02:00:13 $ gh api -H Accept: application/vnd.github+json repos/DRubioG/JC-ESP32P4-M3-DEV
+02:00:13 $ gh api -H Accept: application/vnd.github+json repos/E-M1/guition-jc8012p4a1-esphome-wallpanel
+02:00:13 $ gh api -H Accept: application/vnd.github+json repos/GalusPeres/HomeTiles
+02:00:14 $ gh api -H Accept: application/vnd.github+json repos/Keralots/TouchDeck
+02:00:14 $ gh api -H Accept: application/vnd.github+json repos/LEKPCSTEAM/ESP32-2432S022C-IDF
+02:00:15 $ gh api -H Accept: application/vnd.github+json repos/M0LTE/esp32-knob
+02:00:15 $ gh api -H Accept: application/vnd.github+json repos/MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example
+02:00:15 $ gh api -H Accept: application/vnd.github+json repos/MaxGramser/homeassistant_espscreen
+02:00:16 $ gh api -H Accept: application/vnd.github+json repos/MichalZaniewicz/esphome-guition-jc3636k718c-va
+02:00:16 $ gh api -H Accept: application/vnd.github+json repos/NoosaHydro/2.4inch_ESP32-2432S024
+02:00:16 $ gh api -H Accept: application/vnd.github+json repos/NorthernMan54/JC3248W535EN
+02:00:17 $ gh api -H Accept: application/vnd.github+json repos/OttoMeister/ESP32-1732S019
+02:00:17 $ gh api -H Accept: application/vnd.github+json repos/PrayerfulDrop/ESPHome-Guition-ESP32-S3-4848S040
+02:00:18 $ gh api -H Accept: application/vnd.github+json repos/ZyoungInc/JC4880P443C_BSP
+02:00:18 $ gh api -H Accept: application/vnd.github+json repos/alaltitov/Guition-ESP32-S3-4848S040
+02:00:18 $ gh api -H Accept: application/vnd.github+json repos/ardnew/ESP32-3248S035
+02:00:19 $ gh api -H Accept: application/vnd.github+json repos/baget/JC8048W550-ESPHome
+02:00:19 $ gh api -H Accept: application/vnd.github+json repos/bigbag/JC4880P443C-examples
+02:00:20 $ gh api -H Accept: application/vnd.github+json repos/catorendal-a11y/tessera-deck
+02:00:20 $ gh api -H Accept: application/vnd.github+json repos/charrus/Guition-esp32-p4-jc1060p470-Sci-fi-dashboard
+02:00:20 $ gh api -H Accept: application/vnd.github+json repos/cheops/JC1060P470C_I_W
+02:00:21 $ gh api -H Accept: application/vnd.github+json repos/clowrey/ESPhome-JC3248W535EN
+02:00:21 $ gh api -H Accept: application/vnd.github+json repos/clowrey/esphome-guition-360x360-jc3636w518
+02:00:21 $ gh api -H Accept: application/vnd.github+json repos/de-dh/ESP32-JC3248W535-Micropython-LVGL
+02:00:22 $ gh api -H Accept: application/vnd.github+json repos/dvucinozd/Home-Assistant-MQTT-Voice-Assistant
+02:00:22 $ gh api -H Accept: application/vnd.github+json repos/fbiego/esp32-c3-mini
+02:00:23 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/ESP32-series
+02:00:23 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/K5-series
+02:00:23 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/K7_series
+02:00:24 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/P4-series
+02:00:24 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/Q3_series
+02:00:24 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/W3-series
+02:00:25 $ gh api -H Accept: application/vnd.github+json repos/guitionofficial/W5-series
+02:00:25 $ gh api -H Accept: application/vnd.github+json repos/hexeguitar/ESP32_TFT_PIO
+02:00:26 $ gh api -H Accept: application/vnd.github+json repos/indecenti/NucleoOS-P4
+02:00:26 $ gh api -H Accept: application/vnd.github+json repos/kpeeem/3.2inch_ESP32-2432S032
+02:00:26 $ gh api -H Accept: application/vnd.github+json repos/limpens/esp32-8048S043
+02:00:27 $ gh api -H Accept: application/vnd.github+json repos/maxpill/JC2432W328
+02:00:27 $ gh api -H Accept: application/vnd.github+json repos/moononournation/JC3636W518
+02:00:27 $ gh api -H Accept: application/vnd.github+json repos/mr-sven/esp32-8048S050C
+02:00:28 $ gh api -H Accept: application/vnd.github+json repos/nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518
+02:00:28 $ gh api -H Accept: application/vnd.github+json repos/profi-max/JC4827W543_4.3inch_ESP32S3_board
+02:00:29 $ gh api -H Accept: application/vnd.github+json repos/profi-max/JC8012P4A1_BSP_ESP32P4
+02:00:29 $ gh api -H Accept: application/vnd.github+json repos/rzeldent/esp32-smartdisplay
+02:00:29 $ gh api -H Accept: application/vnd.github+json repos/rzeldent/platformio-espressif32-sunton
+02:00:30 $ gh api -H Accept: application/vnd.github+json repos/sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6
+02:00:30 $ gh api -H Accept: application/vnd.github+json repos/sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6
+02:00:30 $ gh api -H Accept: application/vnd.github+json repos/thelastoutpostworkshop/JC4827W543_LVGLv9
+02:00:31 $ gh api -H Accept: application/vnd.github+json repos/ultramcu/guition-jc4880p4-bsp
+02:00:31 $ gh api -H Accept: application/vnd.github+json repos/ultramcu/guition-jc4880p443c-i-w
+02:00:31 $ gh api -H Accept: application/vnd.github+json repos/vldmr-d/Guition-ESP32-S3-JC4827W543R_I
+02:00:32 $ gh api -H Accept: application/vnd.github+json repos/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-X
+02:00:32 $ gh api -H Accept: application/vnd.github+json repos/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-XC
+02:00:33 $ gh api -H Accept: application/vnd.github+json repos/wegi1/ESP32P4-JC1060P470C-I_W_Y
+02:00:33 $ gh api -H Accept: application/vnd.github+json repos/wegi1/ESP32P4-JC8012P4A1C-I_W_Y
+02:00:33 $ gh api -H Accept: application/vnd.github+json repos/willcrawf/knobby-guition-notes
+02:00:34 $ gh api -H Accept: application/vnd.github+json repos/witnessmenow/ESP32-Cheap-Yellow-Display
+02:00:34 $ gh api -H Accept: application/vnd.github+json repos/zhing2006/esp-gbx
+02:00:34 github: 60 mirrored/known repos checked, 0 updated since last snapshot
+02:00:34   snapshot clumsyCoder00/Sunton-ESP32-8048S043
+02:00:35 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:35 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:36 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 193 files – local 132 (219 MB), release assets 61 (16.18 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
     repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
-14:25:41 $ /usr/bin/python3 build/photos.py
-    photos: 96/104 boards with photos, 5 ≥1000px, 711 images, 15.1 MB; missing: ['ESP32-2432S022 (diagram only)', '4.3inch_8080_Module_SSD1963', '5.0inch_8080_Module_SSD1963', '7.0inch_8080_Module_SSD1963', 'JC1216A018N', 'JC2424W513', 'JC2432A024N', 'JC2432A028N']
-14:25:51 $ node build/build_index.mjs
-    models index 0.20 MB docs index 9.05 MB snippets 1.27 MB docs 4941
-14:25:54 $ /usr/bin/python3 build/gen_sw.py
-    sw.js c29cbd6fa552 65 precached files
-14:25:54 $ /usr/bin/python3 tests/check_links.py
+02:00:36   deleted local copy extra/github/clumsyCoder00__Sunton-ESP32-8048S043.zip
+02:00:36   snapshot thelastoutpostworkshop/JC4827W543_WifiAnalyzer
+02:00:36 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:37 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:37 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 194 files – local 133 (219 MB), release assets 61 (16.18 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:38   deleted local copy extra/github/thelastoutpostworkshop__JC4827W543_WifiAnalyzer.zip
+02:00:38   snapshot thelastoutpostworkshop/JC4827W543_radio_lvgl
+02:00:38 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:38 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:39 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 195 files – local 134 (219 MB), release assets 61 (16.18 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:39   deleted local copy extra/github/thelastoutpostworkshop__JC4827W543_radio_lvgl.zip
+02:00:39   snapshot thelastoutpostworkshop/JC4827W543_AnimatedGIF
+02:00:42 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:43 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:43 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 196 files – local 134 (219 MB), release assets 62 (16.26 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:43 $ bash build/upload_release.sh
+    up    github-thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip (74 MiB)
+02:00:49   deleted local copy extra/github/thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip
+02:00:49   snapshot fusiblemcu/ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C
+02:00:49 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:50 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:50 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 197 files – local 135 (219 MB), release assets 62 (16.26 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:51   deleted local copy extra/github/fusiblemcu__ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C.zip
+02:00:51   snapshot zingo/Sunton_ESP32-8048S043
+02:00:51 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:51 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:52 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 198 files – local 136 (219 MB), release assets 62 (16.26 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:52   deleted local copy extra/github/zingo__Sunton_ESP32-8048S043.zip
+02:00:52   snapshot buccaneer-jak/JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection
+02:00:52 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:53 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:53 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 199 files – local 137 (219 MB), release assets 62 (16.26 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:54   deleted local copy extra/github/buccaneer-jak__JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection.zip
+02:00:54   snapshot JmanNZ/yoRadio-S31-5inch
+02:00:54 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:55 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:55 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 200 files – local 138 (223 MB), release assets 62 (16.26 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:55   deleted local copy extra/github/JmanNZ__yoRadio-S31-5inch.zip
+02:00:55   snapshot Silexperience210/bitcoin-block-clock
+02:00:57 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:00:57 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:00:58 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 201 files – local 138 (223 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:00:58 $ bash build/upload_release.sh
+    up    github-Silexperience210__bitcoin-block-clock.zip (25 MiB)
+02:01:01   deleted local copy extra/github/Silexperience210__bitcoin-block-clock.zip
+02:01:01   snapshot sagdusmir/G32-Grill-Display-480x320-BTpref
+02:01:02 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:03 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:03 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 202 files – local 139 (239 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:04   deleted local copy extra/github/sagdusmir__G32-Grill-Display-480x320-BTpref.zip
+02:01:04   snapshot SovGVD/esp32-pipboy
+02:01:04 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:05 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:05 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 203 files – local 140 (245 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:05   deleted local copy extra/github/SovGVD__esp32-pipboy.zip
+02:01:05   snapshot kariemoorman/cyd-wifi-sniffer
+02:01:05 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:06 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:07 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 204 files – local 141 (245 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:07   deleted local copy extra/github/kariemoorman__cyd-wifi-sniffer.zip
+02:01:07   snapshot Carlo47/CYD_InternetRadio_CT
+02:01:07 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:08 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:08 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 205 files – local 142 (246 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:08   deleted local copy extra/github/Carlo47__CYD_InternetRadio_CT.zip
+02:01:08   snapshot magdalar/RedSmartKnob
+02:01:09 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:09 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:10 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 206 files – local 143 (251 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:10   deleted local copy extra/github/magdalar__RedSmartKnob.zip
+02:01:10   snapshot firsttris/esphome-house-panel
+02:01:10 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:11 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:11 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 207 files – local 144 (254 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:12   deleted local copy extra/github/firsttris__esphome-house-panel.zip
+02:01:12   snapshot loonek/TuneFrame
+02:01:12 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:13 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:13 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 208 files – local 145 (255 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:13   deleted local copy extra/github/loonek__TuneFrame.zip
+02:01:13   snapshot Albert-Benavent-Cabrera/Robot-Core-Display
+02:01:15 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:16 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:16 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 209 files – local 146 (266 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:17   deleted local copy extra/github/Albert-Benavent-Cabrera__Robot-Core-Display.zip
+02:01:17   snapshot DaradiciLevente/jc3248w535c-esphome-termostat
+02:01:17 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:18 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:18 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 210 files – local 147 (270 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:18   deleted local copy extra/github/DaradiciLevente__jc3248w535c-esphome-termostat.zip
+02:01:18   snapshot M0NXD/CheapClock
+02:01:19 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:19 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:20 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 211 files – local 148 (281 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:20   deleted local copy extra/github/M0NXD__CheapClock.zip
+02:01:20   snapshot OperatorB/ESP32-3248S035-LVGL-v8
+02:01:20 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:01:21 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:01:21 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 212 files – local 149 (281 MB), release assets 63 (16.29 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:01:22   deleted local copy extra/github/OperatorB__ESP32-3248S035-LVGL-v8.zip
+02:01:22   snapshot UNICORN-2887/SmartArk-Pro
+02:02:00 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:02:00 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:02:01 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 213 files – local 149 (281 MB), release assets 64 (16.81 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:02:01 $ bash build/upload_release.sh
+    up    github-UNICORN-2887__SmartArk-Pro.zip (502 MiB)
+02:02:24   deleted local copy extra/github/UNICORN-2887__SmartArk-Pro.zip
+02:02:24   snapshot hniman135/esp32-3248s035r-weather-station
+02:02:24 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:02:25 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:02:25 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 214 files – local 150 (281 MB), release assets 64 (16.81 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:02:25   deleted local copy extra/github/hniman135__esp32-3248s035r-weather-station.zip
+02:02:25 == rebuild
+02:02:25 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/build_site.py
+      dropped excluded model: JC2424W513
+      dropped excluded model: 4.3inch_8080_Module_SSD1963
+      dropped excluded model: 5.0inch_8080_Module_SSD1963
+      dropped excluded model: 7.0inch_8080_Module_SSD1963
+      dropped excluded model: JC1216A018N
+      dropped excluded model: JC2432A024N
+      dropped excluded model: JC2432A028N
+    models 281 {'Guition': 93, 'LilyGO': 28, 'M5Stack': 39, 'Waveshare': 79, 'Elecrow': 23, 'Makerfabs': 10, 'DFRobot': 1, 'Seeed Studio': 8}
+    unassigned archives ['F1C100S_keil开发文件.rar', 'LC-PI-200S.rar', 'PCB1-070D02-A1.pdf', 'sdk.rar', 'JC2424W513.zip', 'PC_monitor.zip', 'USB-SERIAL CH340.rar']
+02:02:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/features.py
+    features: 280/281 boards, 2467 features; flash 249, wifi 238, bt 210, psram 193, sd 160, touch-cap 153, speaker 132, battery 127, gpio 98, mic 91, rtc 73, disp-spi 67, imu 55, usb-c 45, disp-rgb 43, uart 38, thread 38, zigbee 38, matter 38, buttons 35, disp-qspi 32, case 31, i2c 27, camera 22, disp-dsi 21, buzzer 21, charger 20, touch-res 19, knob 19, grove 19, disp-epd 16, rgbled 12, sensor 12, rs485 12, can 9, lora 7, ethernet 6, vibration 5, dc-in 5, usb-a 5, disp-8080 4, ir 4, keyboard 4, relay 3, jack-trs 3, gps 3, als 2, poe 2, nfc 1
+02:02:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/offline.py
+    offline: 214 files – local 150 (281 MB), release assets 64 (16.81 GB, split: ['github-guitionofficial__ESP32-series.zip', 'github-guitionofficial__K5-series.zip', 'github-guitionofficial__P4-series.zip', 'github-guitionofficial__W5-series.zip'])
+    repos not mirrored: {'CelliesProjects/JC8012P4A1-LVGL': 'no licence file – linked only', 'CristianoGorla/guition-jc1060p470c-bsp-full-feature-demo': 'no licence file – linked only', 'DRubioG/JC-ESP32P4-M3-DEV': 'no licence file – linked only', 'LEKPCSTEAM/ESP32-2432S022C-IDF': 'no licence file – linked only', 'MMlodzinski/Sunton_ESP32-8048S070c_ESP_IDF_LVGL_example': 'no licence file – linked only', 'NoosaHydro/2.4inch_ESP32-2432S024': 'no licence file – linked only', 'OttoMeister/ESP32-1732S019': 'no licence file – linked only', 'ZyoungInc/JC4880P443C_BSP': 'no licence file – linked only', 'bigbag/JC4880P443C-examples': 'no licence file – linked only', 'cheops/JC1060P470C_I_W': 'no licence file – linked only', 'clowrey/ESPhome-JC3248W535EN': 'no licence file – linked only', 'clowrey/esphome-guition-360x360-jc3636w518': 'no licence file – linked only', 'kpeeem/3.2inch_ESP32-2432S032': 'no licence file – linked only', 'limpens/esp32-8048S043': 'no licence file – linked only', 'maxpill/JC2432W328': 'no licence file – linked only', 'moononournation/JC3636W518': 'no licence file – linked only', 'mr-sven/esp32-8048S050C': 'no licence file – linked only', 'nkinnan/Waveshare-ESP32-S3-Knob-Touch-LCD-1.8_and_Guition-K5-Knob-Series-JC3636K518': 'no licence file – linked only', 'profi-max/JC4827W543_4.3inch_ESP32S3_board': 'no licence file – linked only', 'profi-max/JC8012P4A1_BSP_ESP32P4': 'no licence file – linked only', 'sukesh-ak/JC1060P470C_I_W-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'sukesh-ak/JC8012P4A1-GUITION-ESP32-P4_ESP32-C6': 'no licence file – linked only', 'ultramcu/guition-jc4880p443c-i-w': 'no licence file – linked only', 'vldmr-d/Guition-ESP32-S3-JC4827W543R_I': 'no licence file – linked only', 'wegi1/ESP32P4-JC1060P470C-I_W_Y': 'no licence file – linked only', 'wegi1/ESP32P4-JC8012P4A1C-I_W_Y': 'no licence file – linked only', 'willcrawf/knobby-guition-notes': 'no licence file – linked only'}
+02:02:27 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/photos.py
+    photos: 280/281 boards with photos, 128 ≥1000px, 927 images, 26.5 MB; missing: ['ESP32-2432S022 (diagram only)']
+02:05:19 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/seo.py
+    seo: 281 board pages, 8 vendor pages, sitemap 293 URLs, og-image.png
+02:05:19 $ node build/build_index.mjs
+    models index 0.76 MB docs index 8.99 MB snippets 1.27 MB docs 4927
+02:05:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 build/gen_sw.py
+    sw.js 4424d35aaf9f 66 precached files
+02:05:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 tests/check_links.py
     files without offline copy: 0 []
-    files: 11327 (CF limit 20000) total 737 MB; >25MiB: []; manifest blob refs 41171; missing: 0
-14:25:55 $ git status --porcelain
-     M site/data/search-docs.json
-     M site/docs.html
-     M site/files.html
-     M site/index.html
-     M site/model.html
-     M site/viewer.html
-     M tests/e2e.py
-    ?? .github/workflows/monthly-update.yml
-    ?? build/fonts.py
-    ?? build/gen_sw.py
-    ?? build/last_update/
-    ?? build/photos.py
-    ?? build/update.py
-    ?? build/update.sh
-    ?? data/curated/photos.json
-    ?? data/raw/photo_stats.json
-    ?? screenshots/02-hover-preview.png
-    ?? screenshots/03-catalog-cards-filtered.png
-    ?? screenshots/04-model-JC1060P470C_I_W_Y.png
-    ?? screenshots/05-viewer-JC4880P443C_I_W.png
-    ?? site/assets/fonts/
-    ?? site/assets/img/hd/
-    ?? site/assets/img/th/
-    ?? site/manifest.webmanifest
-    ?? site/sw.js
-14:25:55 57 changed paths in the repository
-14:25:55 done in 79.6s – new boards 0, new files 1, changed 0, errors 0
+    files: 11870 (CF limit 20000) total 828 MB; >25MiB: []; manifest blob refs 41011; missing: 0
+02:05:26 $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 tests/check_seo.py
+    seo check: 281 board pages, 8 vendor pages, sitemap 293 URLs, errors 0
+02:05:28 $ git status --porcelain
+    ?? site/docs/b/2c194963637018d5.pdf
+    ?? site/docs/b/44011737fe83715a.pdf
+    ?? site/docs/b/560eac382ed9f7bd.pdf
+    ?? site/docs/b/67bbf5cef94bc754.pdf
+    ?? site/docs/b/743773c193454eef.pdf
+    ?? site/docs/b/c76d81f084f2b294.pdf
+    ?? site/files/repos/github-Albert-Benavent-Cabrera__Robot-Core-Display.zip
+    ?? site/files/repos/github-Carlo47__CYD_InternetRadio_CT.zip
+    ?? site/files/repos/github-DaradiciLevente__jc3248w535c-esphome-termostat.zip
+    ?? site/files/repos/github-JmanNZ__yoRadio-S31-5inch.zip
+    ?? site/files/repos/github-M0NXD__CheapClock.zip
+    ?? site/files/repos/github-OperatorB__ESP32-3248S035-LVGL-v8.zip
+    ?? site/files/repos/github-SovGVD__esp32-pipboy.zip
+    ?? site/files/repos/github-buccaneer-jak__JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection.zip
+    ?? site/files/repos/github-clumsyCoder00__Sunton-ESP32-8048S043.zip
+    ?? site/files/repos/github-firsttris__esphome-house-panel.zip
+    ?? site/files/repos/github-fusiblemcu__ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C.zip
+    ?? site/files/repos/github-hniman135__esp32-3248s035r-weather-station.zip
+    ?? site/files/repos/github-kariemoorman__cyd-wifi-sniffer.zip
+    ?? site/files/repos/github-loonek__TuneFrame.zip
+    ?? site/files/repos/github-magdalar__RedSmartKnob.zip
+    ?? site/files/repos/github-sagdusmir__G32-Grill-Display-480x320-BTpref.zip
+    ?? site/files/repos/github-thelastoutpostworkshop__JC4827W543_WifiAnalyzer.zip
+    ?? site/files/repos/github-thelastoutpostworkshop__JC4827W543_radio_lvgl.zip
+    ?? site/files/repos/github-zingo__Sunton_ESP32-8048S043.zip
+02:05:28 313 changed paths in the repository
+02:05:28 $ git add -A site data build/last_update

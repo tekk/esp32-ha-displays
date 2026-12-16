@@ -11931,6 +11931,477 @@
   "files_local": []
  },
  {
+  "url": "https://www.guition.com/esp32s31-display-module-/esp32-s31-4-3-inch-display",
+  "category": "esp32s31-display-module-",
+  "title": "ESP32-S31 4.3 inch display",
+  "model": "JC8048F543C_I_W",
+  "intro": "• Powerful Processor: Equipped with ESP32-S31-WROOM-1, dual-core up to 360MHz, integrated Wi‑Fi 6, Classic Bluetooth and Bluetooth 5.4. • Onboard Memory: 16MB PSRAM + 16MB Flash, paired with 320KB ROM, 512KB shared SRAM and 32KB low-power SRAM. • High-Quality IPS Display: 4.3-inch 800×480 IPS TFT screen, 16-bit RGB, 65K colors with excellent wide viewing angle. • Audio & AI Function: Built-in dual microphones, supporting AI voice interaction. • Bare Board with Abundant Interfaces: Without protective enclosure, reserved TF card slot, IO terminals and lithium battery connector for secondary assembly. • Development Support: Compatible with Arduino IDE, ESP-IDF, MicroPython and native Guition platform. The Guition platform supports no-code development, ideal for beginners.",
+  "specs": [
+   [
+    "Brand",
+    "GUITION"
+   ],
+   [
+    "Model",
+    "JC8048F543C_I_W"
+   ],
+   [
+    "Screen Size",
+    "4.3 inch"
+   ],
+   [
+    "Display Type",
+    "IPS TFT"
+   ],
+   [
+    "Resolution",
+    "800×480 (Pixel)"
+   ],
+   [
+    "MCU",
+    "ESP32-S31-WROOM-1-N16R16V"
+   ],
+   [
+    "Processor Frequency",
+    "320MHz Dual-core"
+   ],
+   [
+    "Memory",
+    "320KB ROM, 512KB Shared SRAM, 32KB Low-Power SRAM"
+   ],
+   [
+    "PSRAM",
+    "16MB"
+   ],
+   [
+    "Flash",
+    "16MB"
+   ],
+   [
+    "Touch Type",
+    "Capacitive Touch"
+   ],
+   [
+    "Driver Chip",
+    "ST7265/ST72568P"
+   ],
+   [
+    "Color Support",
+    "16-bit RGB with 65K colors"
+   ],
+   [
+    "Effective Display Area",
+    "95.84x54.66mm"
+   ],
+   [
+    "Module Size",
+    "118.2 x 81.3mm"
+   ],
+   [
+    "Viewing Angle",
+    "IPS Full Viewing"
+   ],
+   [
+    "Operating Temperature",
+    "-20℃ to 70℃"
+   ],
+   [
+    "Storage Temperature",
+    "-30℃ to 80℃"
+   ],
+   [
+    "Operating Voltage",
+    "5V"
+   ],
+   [
+    "Power Consumption",
+    "Approximately 600mA"
+   ],
+   [
+    "Shell",
+    "Without Enclosure"
+   ],
+   [
+    "Connectivity",
+    "Wi‑Fi 6, BLE5.4, Classic Bluetooth"
+   ],
+   [
+    "Interfaces",
+    "TF card slot, IO ports, Lithium battery interface,Microphone"
+   ]
+  ],
+  "files": [],
+  "main_image": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+  "gallery": [
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/484a6800e8b011f1af6cf1479ce0f7a5/Directory/2_1795597924992.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/48545310e8b011f1af6cf1479ce0f7a5/Directory/3_1795597925057.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/484ba080e8b011f1af6cf1479ce0f7a5/Directory/4_1795597925000.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/48547a20e8b011f1af6cf1479ce0f7a5/Directory/5_1795597925058.webp"
+  ],
+  "images_local": [
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+    "local": "assets/img/guition/aab50856188e.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+    "local": "assets/img/guition/f685c20d2a0c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+    "local": "assets/img/guition/5b7379f0fb36.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
+    "local": "assets/img/guition/71059e17b129.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+    "local": "assets/img/guition/c834bd3e1a42.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+    "local": "assets/img/guition/7a713450373c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+    "local": "assets/img/guition/0b9c00a54294.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+    "local": "assets/img/guition/14dfd0ab3088.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+    "local": "assets/img/guition/db33263b003f.webp"
+   }
+  ],
+  "files_local": []
+ },
+ {
+  "url": "https://www.guition.com/esp32s31-display-module-/esp32-s31-4-3-inch-display-module",
+  "category": "esp32s31-display-module-",
+  "title": "ESP32-S31 4.3 inch display module",
+  "model": "JC8048F543C_I_W_Y",
+  "intro": "• Powerful Processor: Equipped with ESP32-S31-WROOM-1, dual-core up to 360MHz, integrated Wi‑Fi 6, Classic Bluetooth and Bluetooth 5.4. • Onboard Memory: 16MB PSRAM + 16MB Flash, paired with 320KB ROM, 512KB shared SRAM and 32KB low-power SRAM. • High-Quality IPS Display: 4.3-inch 800×480 IPS TFT screen, 16-bit RGB, 65K colors with excellent wide viewing angle. • Audio & AI Function: Built-in dual microphones, supporting AI voice interaction. • Enclosed Version with Rich Interfaces: Pre-assembled protective housing, equipped with TF card slot, IO terminals and lithium battery connector. • Development Support: Compatible with Arduino IDE, ESP-IDF, MicroPython and native Guition platform. The Guition platform supports no-code development, ideal for beginners.",
+  "specs": [
+   [
+    "Brand",
+    "GUITION"
+   ],
+   [
+    "Model",
+    "JC8048F543C_I_W_Y"
+   ],
+   [
+    "Screen Size",
+    "4.3 inch"
+   ],
+   [
+    "Display Type",
+    "IPS TFT"
+   ],
+   [
+    "Resolution",
+    "800×480 (Pixel)"
+   ],
+   [
+    "MCU",
+    "ESP32-S31-WROOM-1-N16R16V"
+   ],
+   [
+    "Processor Frequency",
+    "320MHz Dual-core"
+   ],
+   [
+    "Memory",
+    "320KB ROM, 512KB Shared SRAM, 32KB Low-Power SRAM"
+   ],
+   [
+    "PSRAM",
+    "16MB"
+   ],
+   [
+    "Flash",
+    "16MB"
+   ],
+   [
+    "Touch Type",
+    "Capacitive Touch"
+   ],
+   [
+    "Driver Chip",
+    "ST7265/ST72568P"
+   ],
+   [
+    "Color Support",
+    "16-bit RGB with 65K colors"
+   ],
+   [
+    "Effective Display Area",
+    "95.84x54.66mm"
+   ],
+   [
+    "Module Size",
+    "118.2 x 81.3mm"
+   ],
+   [
+    "Viewing Angle",
+    "IPS Full Viewing"
+   ],
+   [
+    "Operating Temperature",
+    "-20℃ to 70℃"
+   ],
+   [
+    "Storage Temperature",
+    "-30℃ to 80℃"
+   ],
+   [
+    "Operating Voltage",
+    "5V"
+   ],
+   [
+    "Power Consumption",
+    "Approximately 600mA"
+   ],
+   [
+    "Shell",
+    "Included"
+   ],
+   [
+    "Connectivity",
+    "Wi‑Fi 6, BLE5.4, Classic Bluetooth"
+   ],
+   [
+    "Interfaces",
+    "TF card slot, IO ports, Lithium battery interface,Microphone"
+   ]
+  ],
+  "files": [],
+  "main_image": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+  "gallery": [
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fe1add60e25f11f1af6cf1479ce0f7a5/Directory/1_1794903733814.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74e0530e7d511f1af6cf1479ce0f7a5/Directory/2_1795504051459.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74db710e7d511f1af6cf1479ce0f7a5/Directory/3_1795504051457.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74e7a60e7d511f1af6cf1479ce0f7a5/Directory/4_1795504051462.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74e5350e7d511f1af6cf1479ce0f7a5/Directory/5_1795504051461.webp"
+  ],
+  "images_local": [
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+    "local": "assets/img/guition/f685c20d2a0c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+    "local": "assets/img/guition/aab50856188e.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+    "local": "assets/img/guition/5b7379f0fb36.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
+    "local": "assets/img/guition/71059e17b129.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+    "local": "assets/img/guition/be8c8e806e20.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+    "local": "assets/img/guition/c834bd3e1a42.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fe1add60e25f11f1af6cf1479ce0f7a5/Directory/1_1794903733814.webp",
+    "local": "assets/img/guition/c32d039dc2f1.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+    "local": "assets/img/guition/0b9c00a54294.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+    "local": "assets/img/guition/db33263b003f.webp"
+   }
+  ],
+  "files_local": []
+ },
+ {
+  "url": "https://www.guition.com/esp32s31-display-module-/esp32-s31-5-inch-display",
+  "category": "esp32s31-display-module-",
+  "title": "ESP32-S31 5 inch display",
+  "model": null,
+  "intro": "",
+  "specs": [
+   [
+    "Brand",
+    "GUITION"
+   ],
+   [
+    "Model",
+    "JC8048F550C_I_W"
+   ],
+   [
+    "Screen Size",
+    "5.0 inch"
+   ],
+   [
+    "Display Type",
+    "IPS TFT"
+   ],
+   [
+    "Resolution",
+    "800×480 (Pixel)"
+   ],
+   [
+    "MCU",
+    "ESP32-S31-WROOM-1-N16R16V"
+   ],
+   [
+    "Processor Frequency",
+    "320MHz Dual-core"
+   ],
+   [
+    "Memory",
+    "320KB ROM, 512KB Shared SRAM, 32KB Low-Power SRAM"
+   ],
+   [
+    "PSRAM",
+    "16MB"
+   ],
+   [
+    "Flash",
+    "16MB"
+   ],
+   [
+    "Touch Type",
+    "Capacitive Touch"
+   ],
+   [
+    "Driver Chip",
+    "ST7265/ST72568P"
+   ],
+   [
+    "Color Support",
+    "16-bit RGB with 65K colors"
+   ],
+   [
+    "Effective Display Area",
+    "108.6x65.6mm"
+   ],
+   [
+    "Module Size",
+    "133 x 93mm"
+   ],
+   [
+    "Viewing Angle",
+    "IPS Full Viewing"
+   ],
+   [
+    "Operating Temperature",
+    "-20℃ to 70℃"
+   ],
+   [
+    "Storage Temperature",
+    "-30℃ to 80℃"
+   ],
+   [
+    "Operating Voltage",
+    "5V"
+   ],
+   [
+    "Power Consumption",
+    "Approximately 600mA"
+   ],
+   [
+    "Shell",
+    "Without Enclosure"
+   ],
+   [
+    "Connectivity",
+    "Wi‑Fi 6, BLE5.4, Classic Bluetooth"
+   ],
+   [
+    "Interfaces",
+    "TF card slot, IO ports, Lithium battery interface"
+   ]
+  ],
+  "files": [],
+  "main_image": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+  "gallery": [
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc09f5d0e6e011f1af6cf1479ce0f7a5/Directory/2_1795398940077.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc14a430e6e011f1af6cf1479ce0f7a5/Directory/3_1795398940147.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0b2e50e6e011f1af6cf1479ce0f7a5/Directory/4_1795398940085.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc18e9f0e6e011f1af6cf1479ce0f7a5/Directory/5_1795398940175.webp"
+  ],
+  "images_local": [
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+    "local": "assets/img/guition/5b7379f0fb36.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+    "local": "assets/img/guition/aab50856188e.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+    "local": "assets/img/guition/f685c20d2a0c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+    "local": "assets/img/guition/be8c8e806e20.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+    "local": "assets/img/guition/c834bd3e1a42.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+    "local": "assets/img/guition/7a713450373c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+    "local": "assets/img/guition/0b9c00a54294.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+    "local": "assets/img/guition/14dfd0ab3088.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+    "local": "assets/img/guition/db33263b003f.webp"
+   }
+  ],
+  "files_local": []
+ },
+ {
   "url": "https://www.guition.com/esp32s31-display-module-/esp32-s31-5-inch-display-module",
   "category": "esp32s31-display-module-",
   "title": "ESP32-S31 5 inch display module",
@@ -11963,7 +12434,7 @@
    ],
    [
     "Processor Frequency",
-    "360MHz Dual-core"
+    "320MHz Dual-core"
    ],
    [
     "Memory",
@@ -11983,19 +12454,19 @@
    ],
    [
     "Driver Chip",
-    "JD9165"
+    "ST7265/ST72568P"
    ],
    [
     "Color Support",
-    "24-bit RGB (16.7M colors)"
+    "16-bit RGB with 65K colors"
    ],
    [
     "Effective Display Area",
-    "154.21×85.92mm"
+    "108.6x65.6mm"
    ],
    [
     "Module Size",
-    "181.80×113.72mm"
+    "133 x 93mm"
    ],
    [
     "Viewing Angle",
@@ -12033,6 +12504,14 @@
   "files": [],
   "main_image": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
   "gallery": [
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fe1add60e25f11f1af6cf1479ce0f7a5/Directory/1_1794903733814.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/864b6fa0e4aa11f1af6cf1479ce0f7a5/Directory/2_1795155647386.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c9c4e890e48e11f1af6cf1479ce0f7a5/Directory/3_1795143734681.webp",
@@ -12045,20 +12524,36 @@
     "local": "assets/img/guition/71059e17b129.webp"
    },
    {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/864b6fa0e4aa11f1af6cf1479ce0f7a5/Directory/2_1795155647386.webp",
-    "local": "assets/img/guition/a36d16826920.webp"
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+    "local": "assets/img/guition/5b7379f0fb36.webp"
    },
    {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c9c4e890e48e11f1af6cf1479ce0f7a5/Directory/3_1795143734681.webp",
-    "local": "assets/img/guition/c4a16e7555ba.webp"
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
+    "local": "assets/img/guition/be8c8e806e20.webp"
    },
    {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c9c92e50e48e11f1af6cf1479ce0f7a5/Directory/4_1795143734709.webp",
-    "local": "assets/img/guition/81f57935036b.webp"
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
+    "local": "assets/img/guition/c834bd3e1a42.webp"
    },
    {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c9c7f5d0e48e11f1af6cf1479ce0f7a5/Directory/5_1795143734701.webp",
-    "local": "assets/img/guition/0b88eea40010.webp"
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fe1add60e25f11f1af6cf1479ce0f7a5/Directory/1_1794903733814.webp",
+    "local": "assets/img/guition/c32d039dc2f1.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
+    "local": "assets/img/guition/7a713450373c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
+    "local": "assets/img/guition/0b9c00a54294.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
+    "local": "assets/img/guition/14dfd0ab3088.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
+    "local": "assets/img/guition/db33263b003f.webp"
    }
   ],
   "files_local": []
@@ -12068,7 +12563,7 @@
   "category": "esp32s31-display-module-",
   "title": "ESP32-S31 7 inch display",
   "model": "JC1060F570C_I_W)",
-  "intro": "• Processing Power: Powered by the ESP32-S31-WROOM-1 MCU with a 360MHz dual-core processor, featuring built-in WiFi 6 and Classic Bluetooth. • Memory Configuration: Comes with 16MB PSRAM, 16MB Flash, and 320KB ROM / 512KB Shared SRAM / 32KB Low-Power SRAM. • Visual Performance: 7.0-inch 1024×600 IPS TFT display offering 24-bit RGB (16.7M colors) and a full viewing angle. • Hardware Design: Features versatile expansion interfaces, including a TF card slot, IO ports, and a lithium battery interface. • Software Support: Seamlessly compatible with Arduino IDE, ESP IDE, MicroPython, and Guition environments.",
+  "intro": "• Processing Power: Powered by the ESP32-S31-WROOM-1 MCU with a 320MHz dual-core processor, featuring built-in WiFi 6 and Classic Bluetooth. • Memory Configuration: Comes with 16MB PSRAM, 16MB Flash, and 320KB ROM / 512KB Shared SRAM / 32KB Low-Power SRAM. • Visual Performance: 7.0-inch 1024×600 IPS TFT display offering 24-bit RGB (16.7M colors) and a full viewing angle. • Hardware Design: Features versatile expansion interfaces, including a TF card slot, IO ports, and a lithium battery interface. • Software Support: Seamlessly compatible with Arduino IDE, ESP IDE, MicroPython, and Guition environments.",
   "specs": [
    [
     "Brand",
@@ -12096,7 +12591,7 @@
    ],
    [
     "Processor Frequency",
-    "360MHz Dual-core"
+    "320MHz Dual-core"
    ],
    [
     "Memory",
@@ -12251,7 +12746,7 @@
    ],
    [
     "Processor Frequency",
-    "360MHz Dual-core"
+    "320MHz Dual-core"
    ],
    [
     "Memory",
@@ -12868,6 +13363,9 @@
   "files": [],
   "main_image": null,
   "gallery": [
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+   "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/61a5e660e3ee11f1af6cf1479ce0f7a5/Directory/1_1795074840518.webp",
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/df1656e0e32e11f1af6cf1479ce0f7a5/Directory/1_1794992587598.webp",
@@ -12878,6 +13376,18 @@
    "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp"
   ],
   "images_local": [
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/485404f0e8b011f1af6cf1479ce0f7a5/Directory/1_1795597925055.webp",
+    "local": "assets/img/guition/aab50856188e.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/b74133f0e7d511f1af6cf1479ce0f7a5/Directory/1_1795504051375.webp",
+    "local": "assets/img/guition/f685c20d2a0c.webp"
+   },
+   {
+    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fc0980a0e6e011f1af6cf1479ce0f7a5/Directory/1_1795398940074.webp",
+    "local": "assets/img/guition/5b7379f0fb36.webp"
+   },
    {
     "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/fdb4e4e0e4aa11f1af6cf1479ce0f7a5/Directory/01_1795155847726.webp",
     "local": "assets/img/guition/71059e17b129.webp"
@@ -12897,18 +13407,6 @@
    {
     "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8f906420d0ec11f1a675c97ba5694db7/Directory/1 拷贝_1792984986466.webp",
     "local": "assets/img/guition/7a713450373c.webp"
-   },
-   {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/948a2210cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808042161.webp",
-    "local": "assets/img/guition/0b9c00a54294.webp"
-   },
-   {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/c76eb290cf5011f1a675c97ba5694db7/Directory/1 拷贝_1792808127545.webp",
-    "local": "assets/img/guition/14dfd0ab3088.webp"
-   },
-   {
-    "src": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/8c2162e0cdbc11f1a0bab18b618d710a/Directory/1 拷贝_1792634511374.webp",
-    "local": "assets/img/guition/db33263b003f.webp"
    }
   ],
   "files_local": []

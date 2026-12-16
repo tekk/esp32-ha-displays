@@ -215,8 +215,8 @@
 "asset": "hmi-display-jc-esp32p4-m3-dev.zip"
 },
 "pan:hmi-display-jc1060f570c-i-w-y": {
-"size": 146843702,
-"sha256": "1f00ddfd32a34d30940cbdacf322cb51c1b53b27504754b477f7dfe8b0f73617",
+"size": 148572272,
+"sha256": "354f92a9723ca7d13a797536a73060c62e77cb8c58e8704b0212115380eb78fd",
 "original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC1060F570C_I_W_Y.zip",
 "kind": "guition-server",
 "type": "release",
@@ -384,9 +384,18 @@
 "url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/hmi-display-jc8012p4a1c-i-w-y.zip",
 "asset": "hmi-display-jc8012p4a1c-i-w-y.zip"
 },
+"pan:hmi-display-jc8048f543c-i-w-y": {
+"size": 64447153,
+"sha256": "431a1c74f3731b06a971b8626edecc2e5d159eac8c9370f212a1fdee12d3a5c3",
+"original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F543C_I_W_Y.zip",
+"kind": "guition-server",
+"type": "release",
+"url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/hmi-display-jc8048f543c-i-w-y.zip",
+"asset": "hmi-display-jc8048f543c-i-w-y.zip"
+},
 "pan:hmi-display-jc8048f550c-i-w-y": {
-"size": 91723599,
-"sha256": "7ccf39fc65a904733b19fca5afd1082c23429d6e22ce6d11187f52c00662276e",
+"size": 91723611,
+"sha256": "e317e8e0f7af5a64c3a229b4c09fab4f787b61d625788d3ba901b1fb8b848a23",
 "original": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F550C_I_W_Y.zip",
 "kind": "guition-server",
 "type": "release",
@@ -1642,6 +1651,207 @@
 "type": "local",
 "url": "files/repos/github-zhing2006__esp-gbx.zip",
 "license_file": "LICENSE"
+},
+"repo:clumsycoder00/sunton-esp32-8048s043": {
+"size": 4180202,
+"sha256": "8f37323132995e40165919b18fa9effa43367fbebc0419ede32ae2480ebbd144",
+"original": "https://github.com/clumsyCoder00/Sunton-ESP32-8048S043",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-clumsyCoder00__Sunton-ESP32-8048S043.zip",
+"license_file": "LICENSE"
+},
+"repo:thelastoutpostworkshop/jc4827w543_wifianalyzer": {
+"size": 6148,
+"sha256": "c24a6b245f05578f3eedc4323c0df19eb1fe1a8bae457f2a40b16fa0540f147a",
+"original": "https://github.com/thelastoutpostworkshop/JC4827W543_WifiAnalyzer",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-thelastoutpostworkshop__JC4827W543_WifiAnalyzer.zip",
+"license_file": "LICENSE"
+},
+"repo:thelastoutpostworkshop/jc4827w543_radio_lvgl": {
+"size": 8872,
+"sha256": "bf410b2b21835c057b2c9561f91a81fe1cce39904bf39396e6ef4df616855c77",
+"original": "https://github.com/thelastoutpostworkshop/JC4827W543_radio_lvgl",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-thelastoutpostworkshop__JC4827W543_radio_lvgl.zip",
+"license_file": "LICENSE"
+},
+"repo:thelastoutpostworkshop/jc4827w543_animatedgif": {
+"size": 78512132,
+"sha256": "8a380463d81e445f57639144a66ff8474ca1389046c2842ed5194e9fc51ada1c",
+"original": "https://github.com/thelastoutpostworkshop/JC4827W543_AnimatedGIF",
+"kind": "repo-snapshot",
+"type": "release",
+"url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/github-thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip",
+"asset": "github-thelastoutpostworkshop__JC4827W543_AnimatedGIF.zip",
+"license_file": "LICENSE"
+},
+"repo:fusiblemcu/esp32-s3-parametric-equaliser-and-crossover-based-on-guition-jc4827w543c": {
+"size": 233258,
+"sha256": "084154bea2acc791f57c30766d0defbed4afa4caee9fee747cac260ae0cf90fb",
+"original": "https://github.com/fusiblemcu/ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-fusiblemcu__ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C.zip",
+"license_file": "LICENSE"
+},
+"repo:zingo/sunton_esp32-8048s043": {
+"size": 15209,
+"sha256": "ece08ca94aa401b1c02c30e681eb11f9c3bc7d6f8a45c3c3e02c5a4c21a1489e",
+"original": "https://github.com/zingo/Sunton_ESP32-8048S043",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-zingo__Sunton_ESP32-8048S043.zip",
+"license_file": "LICENSE"
+},
+"repo:buccaneer-jak/jc4880p443c-p4-to-c6-rs232-communication-and-sd-card-connection": {
+"size": 12016,
+"sha256": "dff2af37a36e35f4a36dae906503a6779d9f8a9994c801629dd7c1e7788c29e6",
+"original": "https://github.com/buccaneer-jak/JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-buccaneer-jak__JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection.zip",
+"license_file": "LICENSE"
+},
+"repo:jmannz/yoradio-s31-5inch": {
+"size": 3690326,
+"sha256": "7c7d08ba023ec2dc99e307e40942095ac261c5f35a976ef8d8e6a564f4accc68",
+"original": "https://github.com/JmanNZ/yoRadio-S31-5inch",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-JmanNZ__yoRadio-S31-5inch.zip",
+"license_file": "LICENSE"
+},
+"repo:silexperience210/bitcoin-block-clock": {
+"size": 27111983,
+"sha256": "9b9b75658c061a02dba53d6ccdb3cd3e63b186f67cf9db9af0e0720ba2eff61d",
+"original": "https://github.com/Silexperience210/bitcoin-block-clock",
+"kind": "repo-snapshot",
+"type": "release",
+"url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/github-Silexperience210__bitcoin-block-clock.zip",
+"asset": "github-Silexperience210__bitcoin-block-clock.zip",
+"license_file": "LICENSE"
+},
+"repo:sagdusmir/g32-grill-display-480x320-btpref": {
+"size": 15565720,
+"sha256": "0c840a318ca9697709f87b7279c651e7c1e8c7c6c962ad06f720b64bdcd9db7b",
+"original": "https://github.com/sagdusmir/G32-Grill-Display-480x320-BTpref",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-sagdusmir__G32-Grill-Display-480x320-BTpref.zip",
+"license_file": "LICENSE"
+},
+"repo:sovgvd/esp32-pipboy": {
+"size": 5872972,
+"sha256": "1cdea978a4b73de8434e683b6f6f5ba5b61649cab4d5674da0b85ce6de824048",
+"original": "https://github.com/SovGVD/esp32-pipboy",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-SovGVD__esp32-pipboy.zip",
+"license_file": "LICENSE"
+},
+"repo:kariemoorman/cyd-wifi-sniffer": {
+"size": 758489,
+"sha256": "0783e942eeb8c7e5f2148f7df9f7168fb3d2633f0cdee85dd907f7456e0b94af",
+"original": "https://github.com/kariemoorman/cyd-wifi-sniffer",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-kariemoorman__cyd-wifi-sniffer.zip",
+"license_file": "LICENSE"
+},
+"repo:carlo47/cyd_internetradio_ct": {
+"size": 859407,
+"sha256": "34a7951deb6ccf28ef694dadcb7e7808495a74c41efa18fdae2775acad23a10a",
+"original": "https://github.com/Carlo47/CYD_InternetRadio_CT",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-Carlo47__CYD_InternetRadio_CT.zip",
+"license_file": "LICENSE"
+},
+"repo:magdalar/redsmartknob": {
+"size": 4479576,
+"sha256": "4c4cc4b165b633f1c0e0682012e81ad7c6acc36249b6ec2889ff2b0111f8c896",
+"original": "https://github.com/magdalar/RedSmartKnob",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-magdalar__RedSmartKnob.zip",
+"license_file": "LICENSE"
+},
+"repo:firsttris/esphome-house-panel": {
+"size": 3089018,
+"sha256": "f340cdec3b4f2e7e6fd36fba43eb217e5fdd140833151084caa2a06f724a3088",
+"original": "https://github.com/firsttris/esphome-house-panel",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-firsttris__esphome-house-panel.zip",
+"license_file": "LICENSE"
+},
+"repo:loonek/tuneframe": {
+"size": 808490,
+"sha256": "b2ad3194c9b7cec82afc550208a0e9171f86167fc0f07b91a11ed8a1dc24a556",
+"original": "https://github.com/loonek/TuneFrame",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-loonek__TuneFrame.zip",
+"license_file": "LICENSE"
+},
+"repo:albert-benavent-cabrera/robot-core-display": {
+"size": 11561153,
+"sha256": "99078d84ba27bd34e01b7f78d240a9dbf3396fe69f87752a24e2c821888ffe56",
+"original": "https://github.com/Albert-Benavent-Cabrera/Robot-Core-Display",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-Albert-Benavent-Cabrera__Robot-Core-Display.zip",
+"license_file": "LICENSE"
+},
+"repo:daradicilevente/jc3248w535c-esphome-termostat": {
+"size": 4183227,
+"sha256": "8faa2a6f69f3765eacec706aca350eab15423c67146048d177288cbd90bfa6ed",
+"original": "https://github.com/DaradiciLevente/jc3248w535c-esphome-termostat",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-DaradiciLevente__jc3248w535c-esphome-termostat.zip",
+"license_file": "LICENSE"
+},
+"repo:m0nxd/cheapclock": {
+"size": 10538349,
+"sha256": "2809298c29b4e23e080b29ead57ba481000df5ce63aa9667855d6e3cc986161d",
+"original": "https://github.com/M0NXD/CheapClock",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-M0NXD__CheapClock.zip",
+"license_file": "LICENSE"
+},
+"repo:operatorb/esp32-3248s035-lvgl-v8": {
+"size": 308422,
+"sha256": "b901bbbfd1e700ed7d5627bb63dce9f1f581496e61f7395d3c94f5cf77ae0556",
+"original": "https://github.com/OperatorB/ESP32-3248S035-LVGL-v8",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-OperatorB__ESP32-3248S035-LVGL-v8.zip",
+"license_file": "LICENSE"
+},
+"repo:unicorn-2887/smartark-pro": {
+"size": 527062176,
+"sha256": "17bf47bff0be2801d9fd32c4b6ba04b63ac82c5b11a357a04693ce3e5cf4038c",
+"original": "https://github.com/UNICORN-2887/SmartArk-Pro",
+"kind": "repo-snapshot",
+"type": "release",
+"url": "https://github.com/tekk/esp32-ha-displays/releases/download/files-v1/github-UNICORN-2887__SmartArk-Pro.zip",
+"asset": "github-UNICORN-2887__SmartArk-Pro.zip",
+"license_file": "LICENSE"
+},
+"repo:hniman135/esp32-3248s035r-weather-station": {
+"size": 289588,
+"sha256": "5dc50b6982e9c4a92f64692202f5b54d703e8a6353f04c4ae3ec1bdb1672fb4d",
+"original": "https://github.com/hniman135/esp32-3248s035r-weather-station",
+"kind": "repo-snapshot",
+"type": "local",
+"url": "files/repos/github-hniman135__esp32-3248s035r-weather-station.zip",
+"license_file": "LICENSE-PubSubClient.txt"
 }
 },
 "repos": {
@@ -1882,6 +2092,94 @@
 "type": "release"
 },
 "zhing2006/esp-gbx": {
+"mirrored": true,
+"type": "local"
+},
+"clumsyCoder00/Sunton-ESP32-8048S043": {
+"mirrored": true,
+"type": "local"
+},
+"thelastoutpostworkshop/JC4827W543_WifiAnalyzer": {
+"mirrored": true,
+"type": "local"
+},
+"thelastoutpostworkshop/JC4827W543_radio_lvgl": {
+"mirrored": true,
+"type": "local"
+},
+"thelastoutpostworkshop/JC4827W543_AnimatedGIF": {
+"mirrored": true,
+"type": "release"
+},
+"fusiblemcu/ESP32-S3-Parametric-Equaliser-and-Crossover-based-on-Guition-JC4827W543C": {
+"mirrored": true,
+"type": "local"
+},
+"zingo/Sunton_ESP32-8048S043": {
+"mirrored": true,
+"type": "local"
+},
+"buccaneer-jak/JC4880P443C-P4-to-C6-RS232-communication-and-SD-Card-connection": {
+"mirrored": true,
+"type": "local"
+},
+"JmanNZ/yoRadio-S31-5inch": {
+"mirrored": true,
+"type": "local"
+},
+"Silexperience210/bitcoin-block-clock": {
+"mirrored": true,
+"type": "release"
+},
+"sagdusmir/G32-Grill-Display-480x320-BTpref": {
+"mirrored": true,
+"type": "local"
+},
+"SovGVD/esp32-pipboy": {
+"mirrored": true,
+"type": "local"
+},
+"kariemoorman/cyd-wifi-sniffer": {
+"mirrored": true,
+"type": "local"
+},
+"Carlo47/CYD_InternetRadio_CT": {
+"mirrored": true,
+"type": "local"
+},
+"magdalar/RedSmartKnob": {
+"mirrored": true,
+"type": "local"
+},
+"firsttris/esphome-house-panel": {
+"mirrored": true,
+"type": "local"
+},
+"loonek/TuneFrame": {
+"mirrored": true,
+"type": "local"
+},
+"Albert-Benavent-Cabrera/Robot-Core-Display": {
+"mirrored": true,
+"type": "local"
+},
+"DaradiciLevente/jc3248w535c-esphome-termostat": {
+"mirrored": true,
+"type": "local"
+},
+"M0NXD/CheapClock": {
+"mirrored": true,
+"type": "local"
+},
+"OperatorB/ESP32-3248S035-LVGL-v8": {
+"mirrored": true,
+"type": "local"
+},
+"UNICORN-2887/SmartArk-Pro": {
+"mirrored": true,
+"type": "release"
+},
+"hniman135/esp32-3248s035r-weather-station": {
 "mirrored": true,
 "type": "local"
 }

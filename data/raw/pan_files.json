@@ -993,40 +993,40 @@
   }
  },
  {
-  "public_id": "k_EzxL2MnO6R3bm9c3ivYg",
+  "public_id": "tWWX7dq-_6DT9Nsf6FwxHA",
   "name": "JC1060F570C_I_W_Y.zip",
   "path": "HMI display/JC1060F570C_I_W_Y.zip",
   "dir_id": 5,
-  "size": 146843702,
+  "size": 148572272,
   "mime": "application/x-zip-compressed",
-  "created_at": "2026-11-04T09:29:53.731042",
+  "created_at": "2026-12-03T03:05:13.624600",
   "dir": "HMI display",
   "directlink": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC1060F570C_I_W_Y.zip",
   "manifest": {
-   "public_id": "k_EzxL2MnO6R3bm9c3ivYg",
+   "public_id": "tWWX7dq-_6DT9Nsf6FwxHA",
    "name": "JC1060F570C_I_W_Y.zip",
    "path": "HMI display/JC1060F570C_I_W_Y.zip",
-   "size": 146843702,
+   "size": 148572272,
    "mime": "application/x-zip-compressed",
    "shard_count": 3,
    "shards": [
     {
      "seq": 0,
-     "sha256": "00c623d152c8fa1659052be141b90c1e49b3f0cfb12ef907e98a4748c15075dd",
+     "sha256": "c4672818602705aaa2f30114ff891e94c5832bdbf32560078fddf7275c093114",
      "size": 50331648,
-     "url": "https://shard.jczn1688.com/00c623d152c8fa1659052be141b90c1e49b3f0cfb12ef907e98a4748c15075dd"
+     "url": "https://shard.jczn1688.com/c4672818602705aaa2f30114ff891e94c5832bdbf32560078fddf7275c093114"
     },
     {
      "seq": 1,
-     "sha256": "28aaf52504a86d0052984c7a516ecc906c78f854f0937481e1e27e4e759ddb18",
+     "sha256": "137672c750ae752690af20ebdd1f1af3181949a18fcf7aeaaae9ca35e1935dab",
      "size": 50331648,
-     "url": "https://shard.jczn1688.com/28aaf52504a86d0052984c7a516ecc906c78f854f0937481e1e27e4e759ddb18"
+     "url": "https://shard.jczn1688.com/137672c750ae752690af20ebdd1f1af3181949a18fcf7aeaaae9ca35e1935dab"
     },
     {
      "seq": 2,
-     "sha256": "35af543c555dd8608b2135a924fd1370bd2e56d19f2e7a4a49550924ed744294",
-     "size": 46180406,
-     "url": "https://shard.jczn1688.com/35af543c555dd8608b2135a924fd1370bd2e56d19f2e7a4a49550924ed744294"
+     "sha256": "8e670089b88340b042a1f3d0e2ea211b4aa48924041c981f6798b5b61d193c95",
+     "size": 47908976,
+     "url": "https://shard.jczn1688.com/8e670089b88340b042a1f3d0e2ea211b4aa48924041c981f6798b5b61d193c95"
     }
    ]
   }
@@ -2118,34 +2118,67 @@
   }
  },
  {
-  "public_id": "ZAgFe-SLkwaTGWtq0yNOqg",
-  "name": "JC8048F550C_I_W_Y.zip",
-  "path": "HMI display/JC8048F550C_I_W_Y.zip",
+  "public_id": "Wn2kpuYkuCCGVaBHuVuXcA",
+  "name": "JC8048F543C_I_W_Y.zip",
+  "path": "HMI display/JC8048F543C_I_W_Y.zip",
   "dir_id": 5,
-  "size": 91723599,
+  "size": 64447153,
   "mime": "application/x-zip-compressed",
-  "created_at": "2026-11-13T07:49:39.802535",
+  "created_at": "2026-12-03T03:03:34.586102",
   "dir": "HMI display",
-  "directlink": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F550C_I_W_Y.zip",
+  "directlink": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F543C_I_W_Y.zip",
   "manifest": {
-   "public_id": "ZAgFe-SLkwaTGWtq0yNOqg",
-   "name": "JC8048F550C_I_W_Y.zip",
-   "path": "HMI display/JC8048F550C_I_W_Y.zip",
-   "size": 91723599,
+   "public_id": "Wn2kpuYkuCCGVaBHuVuXcA",
+   "name": "JC8048F543C_I_W_Y.zip",
+   "path": "HMI display/JC8048F543C_I_W_Y.zip",
+   "size": 64447153,
    "mime": "application/x-zip-compressed",
    "shard_count": 2,
    "shards": [
     {
      "seq": 0,
-     "sha256": "27839858cf167bf355c22fdff9ba4c5e1f5d72ee694f1146739e581f80df812e",
+     "sha256": "1d073c5824f7f76b60eea862467818c4b86fb82346a0306af4c9c193a230572c",
      "size": 50331648,
-     "url": "https://shard.jczn1688.com/27839858cf167bf355c22fdff9ba4c5e1f5d72ee694f1146739e581f80df812e"
+     "url": "https://shard.jczn1688.com/1d073c5824f7f76b60eea862467818c4b86fb82346a0306af4c9c193a230572c"
     },
     {
      "seq": 1,
-     "sha256": "d31e6324f2cad338550f73f6cb57e6fb335476bdfd78ddcf393b30692b0143c0",
-     "size": 41391951,
-     "url": "https://shard.jczn1688.com/d31e6324f2cad338550f73f6cb57e6fb335476bdfd78ddcf393b30692b0143c0"
+     "sha256": "3b99b2f383a44132dc5b7ec9c3bb6e9664041d8902d3eac52db971856d85a6d5",
+     "size": 14115505,
+     "url": "https://shard.jczn1688.com/3b99b2f383a44132dc5b7ec9c3bb6e9664041d8902d3eac52db971856d85a6d5"
+    }
+   ]
+  }
+ },
+ {
+  "public_id": "sOWf-dS-MzxRSNdc8kNB9w",
+  "name": "JC8048F550C_I_W_Y.zip",
+  "path": "HMI display/JC8048F550C_I_W_Y.zip",
+  "dir_id": 5,
+  "size": 91723611,
+  "mime": "application/x-zip-compressed",
+  "created_at": "2026-12-03T03:04:19.023535",
+  "dir": "HMI display",
+  "directlink": "https://pan.jczn1688.com/directlink/1/HMI%20display/JC8048F550C_I_W_Y.zip",
+  "manifest": {
+   "public_id": "sOWf-dS-MzxRSNdc8kNB9w",
+   "name": "JC8048F550C_I_W_Y.zip",
+   "path": "HMI display/JC8048F550C_I_W_Y.zip",
+   "size": 91723611,
+   "mime": "application/x-zip-compressed",
+   "shard_count": 2,
+   "shards": [
+    {
+     "seq": 0,
+     "sha256": "d1d51dd775fa9a61d07b1e81b6342deffa5bbc7223e1044a1b06ce764cf545d8",
+     "size": 50331648,
+     "url": "https://shard.jczn1688.com/d1d51dd775fa9a61d07b1e81b6342deffa5bbc7223e1044a1b06ce764cf545d8"
+    },
+    {
+     "seq": 1,
+     "sha256": "2f3a1188777e50abf573cbfdce7952b334e92b99ebd127f3ffd77bbd6341b7c3",
+     "size": 41391963,
+     "url": "https://shard.jczn1688.com/2f3a1188777e50abf573cbfdce7952b334e92b99ebd127f3ffd77bbd6341b7c3"
     }
    ]
   }

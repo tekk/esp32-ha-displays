@@ -1,0 +1,805 @@
+{
+ "vendor": "Elecrow",
+ "slug": "elecrow",
+ "category": "Elecrow CrowPanel",
+ "image_note": "official Elecrow product photo",
+ "_note": "AUTO-DISCOVERED by build/autoadd.py from official product pages (verbatim values, empty = not stated). Move an entry to data/curated/boards/ after review; curated entries always win.",
+ "boards": [
+  {
+   "id": "elecrow-1-46-esp32-rotary-display-360-360-ips-touchscreen-with-knob-control",
+   "model": "1.46\" ESP32 Rotary Display – 360×360 IPS Touchscreen with Knob Control",
+   "title": "1.46\" ESP32 Rotary Display – 360×360 IPS Touchscreen with Knob Control",
+   "series": "",
+   "sources": [
+    "https://www.elecrow.com/crowpanel-1-46inch-hmi-esp32-rotary-display-360-360-ips-round-touch-knob-screen.html"
+   ],
+   "description": "ESP32 Display 1.46 inch knob screen is an intelligent interactive device equipped with ESP32-S3, supporting WiFi and Bluetooth, with touch and knob operation, providing a highly integrated intelligent interactive solution.",
+   "params": {
+    "mcu": "Equipped with high-performance Xtensa 32-bit LX7 dual-core processor, with a main frequency of up to 240MHz",
+    "size": "1.46\"",
+    "panel": "IPS",
+    "touch": "Capacitive",
+    "resolution": "360x360",
+    "bt": "Bluetooth Low Energy and Bluetooth 5.0",
+    "wifi": "Support 802.11a/b/g/n，2.4GH",
+    "power": "5V/1A",
+    "weight": "60g",
+    "driver_ic": "GC9A01",
+    "psram": "8MB",
+    "dimensions": "48×48×33",
+    "mic": "bit kits",
+    "flash": "16MB",
+    "display": "IPS",
+    "sku": "DHE38128D",
+    "mcu_family": "ESP32"
+   },
+   "spec_rows": [
+    [
+     "Processor",
+     "Equipped with high-performance Xtensa 32-bit LX7 dual-core processor, with a main frequency of up to 240MHz"
+    ],
+    [
+     "System memory",
+     "512KB SRAM、8M PSRAM"
+    ],
+    [
+     "Storage",
+     "16 M Flash"
+    ],
+    [
+     "Size",
+     "1.46 inch"
+    ],
+    [
+     "Screen Type",
+     "IPS"
+    ],
+    [
+     "Touch Type",
+     "Capacitive Touch"
+    ],
+    [
+     "Resolution",
+     "360*360"
+    ],
+    [
+     "Bluetooth",
+     "Bluetooth Low Energy and Bluetooth 5.0"
+    ],
+    [
+     "WiFi",
+     "Support 802.11a/b/g/n，2.4GH"
+    ],
+    [
+     "UART Interface",
+     "ZX-MX 1.25-4P"
+    ],
+    [
+     "I2C interface",
+     "ZX-MX 1.25-4P"
+    ],
+    [
+     "FPC connector",
+     "12P, Power supply burning port, Pitch: 0.5 mm."
+    ],
+    [
+     "Button",
+     "RESET button , BOOT button , confirmation button (knob press switch)"
+    ],
+    [
+     "LED Light",
+     "Power indicator, LED ambient light"
+    ],
+    [
+     "Power Input",
+     "5V/1A"
+    ],
+    [
+     "Operating temperature",
+     "-20~ 65 ℃"
+    ],
+    [
+     "Storage temperature",
+     "- 4 0~ 8 0 ℃"
+    ],
+    [
+     "Operation P ower",
+     "Module：DC5V Main Chip：3.3V"
+    ],
+    [
+     "Shell",
+     "P lastic + acrylic"
+    ],
+    [
+     "Net Weight",
+     "60g"
+    ],
+    [
+     "SKU",
+     "DHE38128D"
+    ],
+    [
+     "DHR55146D",
+     "DHE03921D"
+    ],
+    [
+     "Screen Size",
+     "1.28 inch"
+    ],
+    [
+     "IPS Round",
+     "IPS Round"
+    ],
+    [
+     "Capacitive Touch",
+     "Capacitive Touch"
+    ],
+    [
+     "Brightness",
+     "up to 400"
+    ],
+    [
+     "up to 400",
+     "up to 400"
+    ],
+    [
+     "Display Driver",
+     "GC9A01"
+    ],
+    [
+     "JD9855",
+     "ST7701S"
+    ],
+    [
+     "Main Chip",
+     "ESP32-S3R8"
+    ],
+    [
+     "ESP32-S3R8",
+     "ESP32-S3R8"
+    ],
+    [
+     "CPU Architecture",
+     "Xtensa 32-bit LX7 Dual-core"
+    ],
+    [
+     "Xtensa 32-bit LX7 Dual-core",
+     "Xtensa 32-bit LX7 Dual-core"
+    ],
+    [
+     "Max Frequency",
+     "240MHz"
+    ],
+    [
+     "SRAM",
+     "512KB"
+    ],
+    [
+     "PSRAM",
+     "8MB"
+    ],
+    [
+     "ROM",
+     "384KB"
+    ],
+    [
+     "External Flash",
+     "16MB"
+    ],
+    [
+     "BLE + Bluetooth 5.0",
+     "BLE + Bluetooth 5.0"
+    ],
+    [
+     "Charging Port",
+     "5V Charging Port（ZX-MX 1.25-4P）"
+    ]
+   ],
+   "images": [
+    "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/1/_/1.46_round_rotary_display_1.jpg"
+   ],
+   "files": [],
+   "links": [],
+   "notes": [
+    "Auto-added by the monthly scraper on 2026-12-16 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
+   ],
+   "auto": {
+    "added": "2026-12-16",
+    "vendor_key": "elecrow"
+   }
+  },
+  {
+   "id": "elecrow-crowpanel-2-13-e-paper-hmi-display-122-250-resolution-with-esp32-s3",
+   "model": "CrowPanel 2.13\" E-Paper HMI Display – 122×250 Resolution with ESP32-S3",
+   "title": "CrowPanel 2.13\" E-Paper HMI Display – 122×250 Resolution with ESP32-S3",
+   "series": "",
+   "sources": [
+    "https://www.elecrow.com/crowpanel-esp32-2-13-e-paper-hmi-display-with-122-250-resolution-black-white-color-driven-by-spi-interface.html"
+   ],
+   "description": "2.13\" E-Paper HMI display with 122×250 resolution, ESP32-S3, SPI interface, ultra-low power, power-off retention, and sunlight readability. Ideal for shelf labels, smart home, and portable devices.",
+   "params": {
+    "size": "2.13\"",
+    "mcu": "ESP32-S3, up to 240 MHz",
+    "flash": "8 MB",
+    "psram": "8 MB",
+    "wifi": "Support",
+    "driver_ic": "SSD1680Z, JD79661",
+    "interface": "3-/4-wire SPI",
+    "power": "2.2~3.7V",
+    "mic": "bit kits",
+    "display": "Black and white",
+    "mcu_family": "ESP32-S3",
+    "resolution": "122x250"
+   },
+   "spec_rows": [
+    [
+     "Size",
+     "2.13 inch"
+    ],
+    [
+     "MCU",
+     "ESP32-S3, up to 240 MHz"
+    ],
+    [
+     "Flash",
+     "8 MB"
+    ],
+    [
+     "PSRAM",
+     "8 MB"
+    ],
+    [
+     "WiFi",
+     "Support"
+    ],
+    [
+     "Material",
+     "Active Matrix Electrophoretic Display (AM EPD)"
+    ],
+    [
+     "Driver Chip",
+     "SSD1680Z, JD79661"
+    ],
+    [
+     "Resolution",
+     "122(H)*250(V) Pixel"
+    ],
+    [
+     "Pixel pitch",
+     "0.227*0.226"
+    ],
+    [
+     "Viewing Angle",
+     "Full Viewing Angle"
+    ],
+    [
+     "Communication interface",
+     "3-/4-wire SPI"
+    ],
+    [
+     "Interface",
+     "UART0x1, BATx1(SH1.0-2P), GPIOx1"
+    ],
+    [
+     "Button",
+     "Rotary Switch x1, Menu Button x1, Back Button x1, Reset Button x1, BOOT Button x1"
+    ],
+    [
+     "Development Environment",
+     "Arduino IDE"
+    ],
+    [
+     "Display Color",
+     "Black and white"
+    ],
+    [
+     "Refresh Mode",
+     "Partial refresh (saves more power)"
+    ],
+    [
+     "Battery Input Voltage",
+     "2.2~3.7V"
+    ],
+    [
+     "Operating Temperature",
+     "0~50℃"
+    ],
+    [
+     "Storage Temperature",
+     "-25~70℃"
+    ],
+    [
+     "Active Area",
+     "31.2(H)*63.19(L)(H*L)"
+    ],
+    [
+     "Micro",
+     "bit kits"
+    ],
+    [
+     "Jump to",
+     "#Feature, #Specification, #Different Size Comparison, #Documents, #Review."
+    ],
+    [
+     "Electronic label",
+     "supermarket or shelf product information and price;"
+    ],
+    [
+     "Electronic business card",
+     "display the corresponding participant information;"
+    ],
+    [
+     "Feature",
+     "as the main chip, frequency up to 240MHz;"
+    ],
+    [
+     "Feature",
+     "Support full viewing angle, clearly visible from any angle;"
+    ],
+    [
+     "Feature",
+     "High contrast and high reflectivity"
+    ],
+    [
+     "Feature",
+     ", can provide better visual performance;"
+    ],
+    [
+     "Feature",
+     "Pure reflection mode, no backlight required, completely relying on light reflection to display content, and the displayed content will not be lost even if the power is off;"
+    ],
+    [
+     "Feature",
+     "Hard-coated anti-glare display surface, it can keep the content clearly visible even under direct sunlight;"
+    ],
+    [
+     "Feature",
+     "development environment to get a smooth development experience;"
+    ],
+    [
+     "Feature",
+     "Ultra-low power consumption"
+    ],
+    [
+     "Feature",
+     "and partial refresh function, significantly saving energy;"
+    ],
+    [
+     "Feature",
+     "Rich buttons and interfaces"
+    ],
+    [
+     "Feature",
+     "(such as GPIO interface, UART interface, home button, etc.) for easy development and operation."
+    ],
+    [
+     "Feature",
+     "Electronic label: supermarket or shelf product information and price;"
+    ],
+    [
+     "Feature",
+     "Electronic business card: display the corresponding participant information;"
+    ],
+    [
+     "Feature",
+     "Smart home and other applications."
+    ]
+   ],
+   "images": [
+    "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/2/_/2.13inch_hmi_e_paper_display.png"
+   ],
+   "files": [],
+   "links": [
+    {
+     "title": "GitHub: Elecrow-RD/CrowPanel-ESP32-2.13-E-paper-HMI-Display-with-122-250",
+     "url": "https://github.com/Elecrow-RD/CrowPanel-ESP32-2.13-E-paper-HMI-Display-with-122-250",
+     "type": "official-github"
+    }
+   ],
+   "notes": [
+    "Auto-added by the monthly scraper on 2026-12-16 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
+   ],
+   "auto": {
+    "added": "2026-12-16",
+    "vendor_key": "elecrow"
+   }
+  },
+  {
+   "id": "elecrow-crowpanel-4-2-esp32-e-paper-hmi-display-400-300-spi-interface",
+   "model": "CrowPanel 4.2\" ESP32 E-Paper HMI Display 400×300, SPI Interface",
+   "title": "CrowPanel 4.2\" ESP32 E-Paper HMI Display 400×300, SPI Interface | Elecrow",
+   "series": "",
+   "sources": [
+    "https://www.elecrow.com/crowpanel-esp32-4-2-e-paper-hmi-display-with-400-300-resolution-black-white-color-driven-by-spi-interface.html"
+   ],
+   "description": "4.2\" E-Paper HMI display with 400×300 resolution, ESP32-S3, SPI interface, ultra-low power, power-off retention, and sunlight readability. Ideal for shelf labels, smart home, and portable devices.",
+   "params": {
+    "wifi": "Building an E-Paper Analog Clock with ESP32 - Full Tutorial",
+    "size": "4.2\"",
+    "mcu": "ESP32-S3-WROOM-1-N8R8, up to 240 MHz",
+    "flash": "8 MB",
+    "psram": "8 MB",
+    "driver_ic": "SSD1683",
+    "interface": "3-/4-wire SPI",
+    "power": "2.2~3.7V (BAT, SH1.0-2P)",
+    "mic": "bit kits",
+    "display": "Building an E-Paper Analog Clock with ESP32 - Full Tutorial",
+    "panel": "E-Paper",
+    "mcu_family": "ESP32",
+    "resolution": "400x300"
+   },
+   "spec_rows": [
+    [
+     "CrowPanel ESP32 4.2” E-paper Wi-Fi Info-Dispaly",
+     "Building an E-Paper Analog Clock with ESP32 - Full Tutorial"
+    ],
+    [
+     "Size",
+     "4.2 inch"
+    ],
+    [
+     "MCU",
+     "ESP32-S3-WROOM-1-N8R8, up to 240 MHz"
+    ],
+    [
+     "Flash",
+     "8 MB"
+    ],
+    [
+     "PSRAM",
+     "8 MB"
+    ],
+    [
+     "WiFi",
+     "Support"
+    ],
+    [
+     "Material",
+     "Active Matrix Electrophoretic Display (AM EPD)"
+    ],
+    [
+     "Driver Chip",
+     "SSD1683"
+    ],
+    [
+     "Resolution",
+     "400(H)*300(V) Pixel"
+    ],
+    [
+     "Pixel pitch",
+     "0.212 × 0.212 mm"
+    ],
+    [
+     "Viewing Angle",
+     "Full Viewing Angle"
+    ],
+    [
+     "Communication interface",
+     "3-/4-wire SPI"
+    ],
+    [
+     "Interface",
+     "UART0x1, BATx1(SH1.0-2P), GPIO x1, TF Card Slot x1"
+    ],
+    [
+     "Button",
+     "Rotary Switch x1, Menu Button x1, Back Button x1, Reset Button x1, BOOT Button x1"
+    ],
+    [
+     "Development Environment",
+     "Arduino IDE"
+    ],
+    [
+     "Display Color",
+     "Black and white"
+    ],
+    [
+     "Refresh Mode",
+     "Partial refresh (saves more power)"
+    ],
+    [
+     "Battery Input Voltage",
+     "2.2~3.7V (BAT, SH1.0-2P)"
+    ],
+    [
+     "Case",
+     "White Acrylic Case"
+    ],
+    [
+     "Operating Temperature",
+     "0~50℃"
+    ],
+    [
+     "Storage Temperature",
+     "-25~70℃"
+    ],
+    [
+     "Active Area",
+     "84.8(H)*63.6(L)(H*L)"
+    ],
+    [
+     "Youtuber: Kit Betts-Masters",
+     "Youtuber: Hakista TV (Pinoy Hacker)"
+    ],
+    [
+     "CrowPanel 4.2' E-Paper - Smart Home Display Test",
+     "Porting my Tiny Matter Dishwasher to a CrowPanel E-Paper display"
+    ],
+    [
+     "Youtuber: Tomas McGuinness",
+     "Magazine: tomasmcguinness"
+    ],
+    [
+     "Micro",
+     "bit kits"
+    ],
+    [
+     "Jump to",
+     "#Feature, #Customer's project, #Specification, #Different Size Comparison, #Documents, #Review."
+    ],
+    [
+     "Electronic label",
+     "supermarket or shelf product information and price;"
+    ],
+    [
+     "Electronic business card",
+     "display the corresponding participant information;"
+    ],
+    [
+     "Feature",
+     "CrowPanel 4.2-inch E-Paper display"
+    ],
+    [
+     "Feature",
+     "as the main chip, frequency up to 240MHz;"
+    ],
+    [
+     "Feature",
+     ", no backlight required, completely relying on light reflection to display content, and the displayed content will not be lost even if the power is off;"
+    ],
+    [
+     "Feature",
+     "Hard-coated anti-glare display surface, which can keep the content visible even under direct sunlight;"
+    ],
+    [
+     "Feature",
+     "provide a clearer and more vivid visual experience;"
+    ],
+    [
+     "Feature",
+     "Ultra-low power consumption"
+    ],
+    [
+     "Feature",
+     ", significantly saving energy and extending battery life;"
+    ],
+    [
+     "Feature",
+     ", clearly visible from any angle;"
+    ],
+    [
+     "Feature",
+     "Rich buttons and interfaces (such as"
+    ],
+    [
+     "Feature",
+     "GPIO interface, UART interface, home button"
+    ],
+    [
+     "Feature",
+     ", etc.) for easy development and operation;"
+    ]
+   ],
+   "images": [
+    "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/4/_/4.2_inch_esp32_hmi_e-paper_display.png"
+   ],
+   "files": [],
+   "links": [],
+   "notes": [
+    "Auto-added by the monthly scraper on 2026-12-16 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
+   ],
+   "auto": {
+    "added": "2026-12-16",
+    "vendor_key": "elecrow"
+   }
+  },
+  {
+   "id": "elecrow-crowpanel-5-79-e-paper-hmi-display-272-792-resolution-with-esp32-s3",
+   "model": "CrowPanel 5.79\" E-Paper HMI Display – 272×792 Resolution with ESP32-S3",
+   "title": "CrowPanel 5.79\" E-Paper HMI Display – 272×792 Resolution with ESP32-S3",
+   "series": "",
+   "sources": [
+    "https://www.elecrow.com/crowpanel-esp32-5-79-e-paper-hmi-display-with-272-792-resolution-black-white-color-driven-by-spi-interface.html"
+   ],
+   "description": "5.79\" E-Paper HMI display with 272×792 resolution, ESP32-S3, ultra-low power, sunlight-readable, and power-off retention. SPI interface. Ideal for shelf labels, e-readers, and smart home devices.",
+   "params": {
+    "size": "5.79\"",
+    "mcu": "ESP32-S3-WROOM-1-N8R8，up to 240 MHz",
+    "flash": "8 MB",
+    "psram": "8 MB",
+    "wifi": "Support",
+    "driver_ic": "SSD1683*2",
+    "interface": "3-/4-wire SPI, default 4-wire SPI",
+    "mic": "bit kits",
+    "display": "Black and white",
+    "panel": "E-Paper",
+    "mcu_family": "ESP32-S3",
+    "resolution": "272x792"
+   },
+   "spec_rows": [
+    [
+     "Size",
+     "5.79 inch"
+    ],
+    [
+     "MCU",
+     "ESP32-S3-WROOM-1-N8R8，up to 240 MHz"
+    ],
+    [
+     "Flash",
+     "8 MB"
+    ],
+    [
+     "PSRAM",
+     "8 MB"
+    ],
+    [
+     "WiFi",
+     "Support"
+    ],
+    [
+     "Material",
+     "Active Matrix Electrophoretic Display (AM EPD)"
+    ],
+    [
+     "Driver Chip",
+     "SSD1683*2"
+    ],
+    [
+     "Resolution",
+     "272(H)*792(L) Pixel"
+    ],
+    [
+     "Pixel pitch",
+     "0.1755 × 0.1755 mm"
+    ],
+    [
+     "Viewing Angle",
+     "Full Viewing Angle"
+    ],
+    [
+     "Communication interface",
+     "3-/4-wire SPI, default 4-wire SPI"
+    ],
+    [
+     "Interface",
+     "UART0x1, BATx1(SH1.0-2P), GPIOx1, TF Card Slot x1"
+    ],
+    [
+     "Button",
+     "Rotary Switch x1, Menu Button x1, Back Button x1, Reset Button x1, BOOT Button x1"
+    ],
+    [
+     "Development Environment",
+     "Arduino IDE"
+    ],
+    [
+     "Display Color",
+     "Black and white"
+    ],
+    [
+     "Refresh Mode",
+     "Partial refresh (saves more power)"
+    ],
+    [
+     "Display Voltage",
+     "2.2~3.7V"
+    ],
+    [
+     "Operating Temperature",
+     "0~50℃"
+    ],
+    [
+     "Storage Temperature",
+     "-25~70℃"
+    ],
+    [
+     "Active Area",
+     "47.74 × 139.00 mm (H × L)"
+    ],
+    [
+     "Elecrow E-Paper Display - A curious delivery",
+     "電子ペーパーで天気予報ステーションを作る！"
+    ],
+    [
+     "Youtuber: The Aussie Repair Guy",
+     "Youtuber: ITエンジニアもりしーの動画"
+    ],
+    [
+     "전자종이(E-Paper) 디스플레이로 날씨달력 시계를 만들어 보자",
+     "Elecrow CrowPanel 5.79″ E-Paper ESP32 Display Review"
+    ],
+    [
+     "Youtuber: 틴맨크래프트TinmanCraft",
+     "Magazine: MAKERHACKS"
+    ],
+    [
+     "Micro",
+     "bit kits"
+    ],
+    [
+     "Jump to",
+     "#Customer's project, #Feature, #Specification, #Different Size Comparison, #Documents, #Review."
+    ],
+    [
+     "Electronic label",
+     "supermarket or shelf product information and price;"
+    ],
+    [
+     "Electronic business card",
+     "display the corresponding participant information;"
+    ],
+    [
+     "Feature",
+     "5.79-inch E-Paper display, 272*792 resolution, black and white, using SPI interface communication;"
+    ],
+    [
+     "Feature",
+     "ESP32-S3 as the main chip, frequency of up to 240MHz;"
+    ],
+    [
+     "Feature",
+     "Pure reflection mode, completely relying on light reflection to display content, no backlight is required, and the displayed content will not be lost even if the power is off;"
+    ],
+    [
+     "Feature",
+     "Hard-coated anti-glare display surface effectively resists glare;"
+    ],
+    [
+     "Feature",
+     "High contrast and high reflectivity provide a clearer and more vivid visual experience;"
+    ],
+    [
+     "Feature",
+     "Ultra-low power consumption and partial refresh function, significantly saving energy and achieving long standby time;"
+    ],
+    [
+     "Feature",
+     "Support full viewing angle, clearly visible from any angle;"
+    ],
+    [
+     "Feature",
+     "Rich buttons and interfaces (such as GPIO interface, UART interface, home button, etc.) for easy development and operation;"
+    ],
+    [
+     "Feature",
+     "Support Arduino IDE development environments, suitable for different people's needs, simplifying the secondary development process."
+    ],
+    [
+     "Feature",
+     "Electronic label: supermarket or shelf product information and price;"
+    ],
+    [
+     "Feature",
+     "Electronic business card: display the corresponding participant information;"
+    ],
+    [
+     "Feature",
+     "Smart home and other applications."
+    ]
+   ],
+   "images": [
+    "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/e/s/esp32_5.79_e-paper_hmi_display_1_1.png"
+   ],
+   "files": [],
+   "links": [],
+   "notes": [
+    "Auto-added by the monthly scraper on 2026-12-16 from the official product page; values are copied verbatim from that page, fields it does not state are empty. Not yet hand-reviewed."
+   ],
+   "auto": {
+    "added": "2026-12-16",
+    "vendor_key": "elecrow"
+   }
+  }
+ ]
+}
