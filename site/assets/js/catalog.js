@@ -206,16 +206,16 @@
   const cell = (m, k, q) => {
     const p = m.params;
     switch (k) {
-      case 'thumb': { const im = m.images[0]; return `<td>${im ? `<a href="${modelURL(m.id)}" data-pv="${esc(m.id)}" tabindex="-1"><img class="th" loading="lazy" decoding="async" width="52" height="38" src="${esc(im.thumb || im.src)}" alt="${esc(m.model)}"></a>` : ''}</td>`; }
-      case 'model': return `<td class="m"><a href="${modelURL(m.id)}" data-pv="${esc(m.id)}">${highlight(m.model, q)}</a>${m.notes.some((n) => n.level === 'warning') ? ' <span class="badge warn" title="variant warning">!</span>' : ''}${m.downloads_only ? ' <span class="badge info" title="only on the file server">fs</span>' : ''}</td>`;
-      case 'features': return `<td class="feats">${ficons(m, 18, { click: true }) || '<span class="na">—</span>'}</td>`;
-      case 'tags': return `<td>${m.tags.slice(0, 6).map((t) => `<span class="tag" data-tag="${esc(t)}">${esc(t)}</span>`).join(' ')}</td>`;
-      default: { const v = val(m, k); return `<td class="${v ? '' : 'na'}" title="${esc(v)}">${v ? esc(String(v).length > 34 ? String(v).slice(0, 32) + '…' : v) : '—'}</td>`; }
+      case 'thumb': { const im = m.images[0]; return `<td data-col="thumb">${im ? `<a href="${modelURL(m.id)}" data-pv="${esc(m.id)}" tabindex="-1"><img class="th" loading="lazy" decoding="async" width="52" height="38" src="${esc(im.thumb || im.src)}" alt="${esc(m.model)}"></a>` : ''}</td>`; }
+      case 'model': return `<td class="m" data-col="model"><a href="${modelURL(m.id)}" data-pv="${esc(m.id)}">${highlight(m.model, q)}</a>${m.notes.some((n) => n.level === 'warning') ? ' <span class="badge warn" title="variant warning">!</span>' : ''}${m.downloads_only ? ' <span class="badge info" title="only on the file server">fs</span>' : ''}</td>`;
+      case 'features': return `<td class="feats" data-col="features">${ficons(m, 18, { click: true }) || '<span class="na">—</span>'}</td>`;
+      case 'tags': return `<td data-col="tags">${m.tags.slice(0, 6).map((t) => `<span class="tag" data-tag="${esc(t)}">${esc(t)}</span>`).join(' ')}</td>`;
+      default: { const v = val(m, k); return `<td data-col="${k}" class="${v ? '' : 'na'}" title="${esc(v)}">${v ? esc(String(v).length > 34 ? String(v).slice(0, 32) + '…' : v) : '—'}</td>`; }
     }
   };
   function renderTable(list) {
     const cols = COLS.filter((c) => c[0] !== 'features' && st.cols.has(c[0])).concat([COLS.find((c) => c[0] === 'features')]);
-    const head = cols.map(([k, l]) => `<th data-sort="${k === 'thumb' ? '' : k}">${esc(l)}${st.sort === k ? ` <span class="ar">${st.dir === 'asc' ? '▲' : '▼'}</span>` : ''}</th>`).join('');
+    const head = cols.map(([k, l]) => `<th data-col="${k}" data-sort="${k === 'thumb' ? '' : k}">${esc(l)}${st.sort === k ? ` <span class="ar">${st.dir === 'asc' ? '▲' : '▼'}</span>` : ''}</th>`).join('');
     const q = parseQuery(st.q).free;
     return `<div class="tblwrap"><table class="grid"><thead><tr>${head}</tr></thead><tbody>${list.map((m) => `<tr>${cols.map((c) => cell(m, c[0], q)).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
@@ -271,6 +271,7 @@
     if (vt) vt.classList.toggle('on', st.view === 'table');
     if (vc) vc.classList.toggle('on', st.view === 'cards');
     $('#colsmenu').style.display = st.view === 'table' ? '' : 'none';
+    if (st.view !== 'table' && colsOpen) closeCols(false);
     $('#sort').value = st.sort;
     $('#dir').textContent = st.dir === 'asc' ? '↑ Asc' : '↓ Desc';
     writeHash();
@@ -291,6 +292,44 @@
     a.href = URL.createObjectURL(new Blob([rows.join('\n')], { type: 'text/csv' }));
     a.download = 'guition-catalog.csv';
     a.click();
+  }
+
+  // ---------- Columns picker: anchored popover on desktop, bottom sheet on narrow screens
+  let colsOpen = false;
+  function placeCols() {
+    const panel = $('#colspanel');
+    if (!panel || panel.hidden) return;
+    if (isNarrow()) { panel.style.left = ''; panel.style.top = ''; panel.style.maxHeight = ''; return; }
+    const r = $('#colsbtn').getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight, gap = 6;
+    const pw = panel.offsetWidth;
+    let left = r.right - pw;                                   // align the panel's right edge with the button
+    left = Math.max(8, Math.min(left, vw - pw - 8));            // never clip off either side
+    const below = vh - r.bottom - gap - 8, above = r.top - gap - 8;
+    let top;
+    if (below >= Math.min(panel.scrollHeight, 320) || below >= above) { top = r.bottom + gap; panel.style.maxHeight = Math.max(160, below) + 'px'; }
+    else { panel.style.maxHeight = Math.max(160, above) + 'px'; top = r.top - gap - panel.offsetHeight; }
+    panel.style.left = Math.round(left) + 'px';
+    panel.style.top = Math.round(Math.max(8, top)) + 'px';
+  }
+  function openCols() {
+    if (drawerOpen) closeDrawer();
+    colsOpen = true;
+    const panel = $('#colspanel');
+    panel.hidden = false;
+    const narrow = isNarrow();
+    panel.setAttribute('aria-modal', narrow ? 'true' : 'false');
+    if (narrow) { $('#cscrim').hidden = false; document.body.classList.add('cols-open'); }
+    $('#colsbtn').setAttribute('aria-expanded', 'true');
+    placeCols();
+    const first = $('#colsclose'); if (first) first.focus({ preventScroll: true });
+  }
+  function closeCols(focusBtn = true) {
+    colsOpen = false;
+    const panel = $('#colspanel'); if (panel) panel.hidden = true;
+    const scrim = $('#cscrim'); if (scrim) scrim.hidden = true;
+    document.body.classList.remove('cols-open');
+    const btn = $('#colsbtn');
+    if (btn) { btn.setAttribute('aria-expanded', 'false'); if (focusBtn && btn.offsetParent) btn.focus({ preventScroll: true }); }
   }
 
   function openDrawer() {
@@ -319,6 +358,7 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === '/' && document.activeElement !== qi && !/input|select|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); qi.focus(); qi.select(); }
       if (e.key === 'Escape' && document.activeElement === qi) { qi.value = ''; st.q = ''; render(); }
+      if (e.key === 'Escape' && colsOpen) { e.preventDefault(); closeCols(); return; }
       if (e.key === 'Escape' && drawerOpen) { e.preventDefault(); closeDrawer(); }
     });
     $('#facets').addEventListener('change', (e) => { if (e.target.type === 'checkbox') toggle(e.target.closest('.facet').dataset.k, e.target.value); });
@@ -353,13 +393,28 @@
     $('#vcards').addEventListener('click', () => setView('cards'));
     $('#csv').addEventListener('click', exportCSV);
     $('#reset').addEventListener('click', reset);
-    $('#colsbtn').addEventListener('click', (e) => { e.stopPropagation(); $('#colsmenu').classList.toggle('open'); });
-    document.addEventListener('click', (e) => { if (!e.target.closest('#colsmenu')) $('#colsmenu').classList.remove('open'); });
+    $('#colsbtn').addEventListener('click', (e) => { e.stopPropagation(); colsOpen ? closeCols() : openCols(); });
+    $('#colsclose').addEventListener('click', () => closeCols());
+    $('#colsdone').addEventListener('click', () => closeCols());
+    $('#colsreset').addEventListener('click', () => {
+      st.cols = new Set(COLS.filter((x) => x[2]).map((x) => x[0]));
+      $$('#colslist input').forEach((i) => { i.checked = st.cols.has(i.value); });
+      render();
+    });
+    $('#cscrim').addEventListener('click', () => closeCols());
+    // desktop popover: a click outside the panel (and not on its button) closes it
+    document.addEventListener('click', (e) => {
+      if (!colsOpen || isNarrow()) return;
+      if (e.target.closest('#colspanel') || e.target.closest('#colsbtn')) return;
+      closeCols(false);
+    });
+    window.addEventListener('resize', () => { if (colsOpen) placeCols(); });
+    window.addEventListener('scroll', () => { if (colsOpen && !isNarrow()) placeCols(); }, { passive: true });
     $('#results').addEventListener('keydown', (e) => { const fi = e.target.closest && e.target.closest('.fi.fclick'); if (fi && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle('feat', fi.dataset.fname); } });
-    $('#colslist').innerHTML = COLS.filter((c) => c[0] !== 'model' && c[0] !== 'features').map(([k, l]) => `<label><input type="checkbox" value="${k}" ${st.cols.has(k) ? 'checked' : ''}> ${esc(l || 'image')}</label>`).join('');
+    $('#colslist').innerHTML = COLS.filter((c) => c[0] !== 'model' && c[0] !== 'features').map(([k, l]) => `<label><input type="checkbox" value="${k}" ${st.cols.has(k) ? 'checked' : ''}><span>${esc(l || 'Image')}</span></label>`).join('');
     $('#colslist').addEventListener('change', (e) => { e.target.checked ? st.cols.add(e.target.value) : st.cols.delete(e.target.value); render(); });
     window.addEventListener('hashchange', () => { readHash(); qi.value = st.q; render(); });
-    const fbtn = $('#fbtn'); if (fbtn) fbtn.addEventListener('click', () => { drawerOpen ? closeDrawer() : openDrawer(); });
+    const fbtn = $('#fbtn'); if (fbtn) fbtn.addEventListener('click', () => { if (drawerOpen) closeDrawer(); else { if (colsOpen) closeCols(false); openDrawer(); } });
     const fscrim = $('#fscrim'); if (fscrim) fscrim.addEventListener('click', closeDrawer);
     const fclose = $('#fclose'); if (fclose) fclose.addEventListener('click', closeDrawer);
     const fclear = $('#fclear'); if (fclear) fclear.addEventListener('click', () => { reset(); });

@@ -62,7 +62,7 @@
         <label class="count">sort
           <select id="sort"></select></label>
         <button type="button" id="dir" title="toggle sort direction">↓</button>
-        <div class="colsmenu" id="colsmenu"><button type="button" id="colsbtn" title="choose table columns">Columns</button><div class="menu" id="colslist"></div></div>
+        <div class="colsmenu" id="colsmenu"><button type="button" id="colsbtn" title="choose table columns" aria-haspopup="dialog" aria-expanded="false" aria-controls="colspanel">Columns</button></div>
         <button type="button" id="vlist" title="list view">List</button>
         <button type="button" id="vtable" title="table view">Table</button>
         <button type="button" id="vcards" title="card view">Cards</button>
@@ -75,6 +75,18 @@
   </div>
 </div>
 <div class="fscrim" id="fscrim"></div>
+<div class="cscrim" id="cscrim" hidden></div>
+<div class="colspanel" id="colspanel" role="dialog" aria-labelledby="colstitle" hidden>
+  <div class="colspanel-head">
+    <h3 id="colstitle">Table columns</h3>
+    <button type="button" id="colsclose" aria-label="Close column picker">Close</button>
+  </div>
+  <div class="colslist" id="colslist"></div>
+  <div class="colspanel-foot">
+    <button type="button" id="colsreset">Default columns</button>
+    <button type="button" id="colsdone" class="pri">Done</button>
+  </div>
+</div>
 
 
 <!--SEO:FOOT-->

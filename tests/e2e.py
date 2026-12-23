@@ -308,6 +308,82 @@ with sync_playwright() as p:
     check_view(p2, 'mobile_ov_files_375')
     c2.close()
 
+    # ---------- Phase 10: Table -> Columns picker on phones and tablet ----------
+    COLS_STATE = """() => {
+      const p = document.getElementById('colspanel');
+      if (!p) return {present: false};
+      const r = p.getBoundingClientRect(), iw = window.innerWidth, ih = window.innerHeight;
+      const labels = [...p.querySelectorAll('#colslist label')];
+      const vis = labels.filter((l) => { const b = l.getBoundingClientRect(); return b.width > 0 && b.height > 0 && b.left >= -1 && b.right <= iw + 1 && b.top >= -1 && b.bottom <= ih + 1; });
+      const inputs = [...p.querySelectorAll('#colslist input[type=checkbox]')].filter((i) => { const b = i.getBoundingClientRect(); return b.width > 0 && b.left >= 0 && b.right <= iw; });
+      return {present: true, hidden: p.hidden, x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height),
+              inside: r.width > 0 && r.height > 0 && r.left >= -1 && r.top >= -1 && r.right <= iw + 1 && r.bottom <= ih + 1,
+              labels: labels.length, visible_labels: vis.length, visible_inputs: inputs.length,
+              min_label_h: Math.round(Math.min(...labels.map((l) => l.getBoundingClientRect().height))),
+              expanded: document.getElementById('colsbtn').getAttribute('aria-expanded'),
+              page_overflow: document.documentElement.scrollWidth > iw + 1};
+    }"""
+    HEADS = "[...document.querySelectorAll('#results table.grid thead th')].map((t) => t.dataset.col)"
+
+    def columns_flow(page, key, touch, shot_name=None):
+        page.goto(BASE + 'index.html'); page.wait_for_timeout(1600)
+        click = (lambda loc: loc.tap()) if touch else (lambda loc: loc.click())
+        click(page.locator('#vtable')); page.wait_for_timeout(600)
+        res[key + '_table_overflow'] = overflows(page)
+        res[key + '_table_in_wrap'] = page.evaluate("""() => { const w = document.querySelector('.tblwrap'); return !!w && w.getBoundingClientRect().width <= window.innerWidth + 1; }""")
+        click(page.locator('#colsbtn')); page.wait_for_timeout(500)
+        st = page.evaluate(COLS_STATE)
+        res[key + '_cols'] = st
+        res[key + '_cols_ok'] = bool(st.get('present') and not st['hidden'] and st['inside'] and st['visible_labels'] >= 5
+                                     and st['visible_inputs'] >= 5 and st['expanded'] == 'true' and not st['page_overflow']
+                                     and (not touch or st['min_label_h'] >= 44))
+        if shot_name: shot(page, shot_name)
+        before = page.evaluate(HEADS)
+        click(page.locator('#colslist input[value="vendor"]')); page.wait_for_timeout(400)
+        hidden = page.evaluate(HEADS)
+        res[key + '_toggle_hides'] = 'vendor' in before and 'vendor' not in hidden
+        res[key + '_stays_open_after_toggle'] = page.evaluate("!document.getElementById('colspanel').hidden")
+        click(page.locator('#colslist input[value="vendor"]')); page.wait_for_timeout(400)
+        res[key + '_toggle_shows'] = 'vendor' in page.evaluate(HEADS)
+        if touch:
+            click(page.locator('#colsdone'))
+        else:
+            page.keyboard.press('Escape')
+        page.wait_for_timeout(300)
+        res[key + '_closed'] = page.evaluate("document.getElementById('colspanel').hidden && document.getElementById('cscrim').hidden && !document.body.classList.contains('cols-open') && document.getElementById('colsbtn').getAttribute('aria-expanded') == 'false'")
+        if touch:
+            # backdrop + Escape dismissal, and no clash with the Filters drawer
+            click(page.locator('#colsbtn')); page.wait_for_timeout(400)
+            page.keyboard.press('Escape'); page.wait_for_timeout(300)
+            res[key + '_escape_closes'] = page.evaluate("document.getElementById('colspanel').hidden")
+            click(page.locator('#colsbtn')); page.wait_for_timeout(400)
+            page.touchscreen.tap(page.viewport_size['width'] / 2, 40); page.wait_for_timeout(400)
+            res[key + '_backdrop_closes'] = page.evaluate("document.getElementById('colspanel').hidden && document.getElementById('cscrim').hidden")
+            click(page.locator('#fbtn')); page.wait_for_timeout(500)
+            page.evaluate("document.getElementById('colsbtn').click()"); page.wait_for_timeout(500)
+            res[key + '_cols_closes_filters'] = page.evaluate("!document.getElementById('colspanel').hidden && !document.getElementById('filters').classList.contains('open')")
+            page.keyboard.press('Escape'); page.wait_for_timeout(300)
+
+    for (cw, ch) in ((375, 812), (390, 844)):
+        cc, cp = new_mobile(cw, ch)
+        columns_flow(cp, f'cols_{cw}', True, 'mobile-table-columns.png' if cw == 390 else None)
+        if cw == 390:
+            cp.goto(BASE + 'index.html#view=table'); cp.wait_for_timeout(1500)
+            shot(cp, 'mobile-table.png')
+        cc.close()
+
+    tc = b.new_context(viewport={'width': 768, 'height': 1024}, has_touch=True, service_workers='block')
+    tc.route('**/*', route)
+    tp = tc.new_page()
+    tp.on('console', lambda m: m.type == 'error' and errors.append(f'{tp.url}: {m.text}'))
+    tp.on('pageerror', lambda e: errors.append(f'{tp.url}: PAGEERROR {e}'))
+    tp.on('response', lambda r: r.status >= 400 and bad.append(f'{r.status} {r.url}'))
+    columns_flow(tp, 'cols_768', True, None)
+    tp.goto(BASE + 'index.html#view=table'); tp.wait_for_timeout(1500)
+    res['tablet_768_overflow'] = overflows(tp)
+    shot(tp, 'tablet-catalog.png')
+    tc.close()
+
     b.close()
 print(json.dumps(res, indent=1, ensure_ascii=False))
 print('console errors:', len(errors)); [print(' ', e) for e in errors[:20]]
@@ -324,6 +400,10 @@ ok = (not errors and not bad and not external and res.get('hover_visible') and r
       and res.get('mobile_footer_outer_details') == 1 and res.get('mobile_footer_details_open') == 0 and res.get('mobile_footer_dir_links') == len(ms)
       and res.get('mobile_header_sticky') == 'static' and (res.get('mobile_first_row_top') or 999) <= 420
       and res.get('mobile_table_in_wrap') and res.get('mobile_files_stacked')
+      and all(res.get(f'{k}_cols_ok') and res.get(f'{k}_toggle_hides') and res.get(f'{k}_toggle_shows') and res.get(f'{k}_stays_open_after_toggle')
+              and res.get(f'{k}_closed') and res.get(f'{k}_escape_closes') and res.get(f'{k}_backdrop_closes') and res.get(f'{k}_cols_closes_filters')
+              and not res.get(f'{k}_table_overflow') and res.get(f'{k}_table_in_wrap') for k in ('cols_375', 'cols_390', 'cols_768'))
+      and not res.get('tablet_768_overflow')
       and not ov_fail)
 if ov_fail:
     print('horizontal overflow:', {k: res[k] for k in ov_fail})
